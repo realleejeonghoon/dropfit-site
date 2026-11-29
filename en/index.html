@@ -1076,6 +1076,9 @@
   .ml-msg.ok { color: var(--sky, #3C608A); }
   .ml-msg.no { color: #B3261E; }
   .ml-copy { margin: 6px 0 0; font-size: 13px; }
+  .m-tag { margin: 0 0 10px; font-size: 13px; color: var(--ink-3); }   /* 11/30 휴대폰 첫 화면: Mac으로 보내기를 맨 앞에 */
+  .m-send { margin: 16px 0 0; } .m-send .pill { width: 100%; justify-content: center; }
+  .ml-or { margin: 18px 0 0; font-size: 13px; color: var(--ink-3); }
   .ml-copy button { background: none; border: 0; padding: 0; font: inherit; color: var(--ink-2); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
   .not-mac .m-first .tz-voice { margin: 30px auto 0; opacity: 1; transform: none; }
   .not-mac .uses { display: none; }
@@ -1112,21 +1115,23 @@
       <a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
     </div>
     <a class="pill sm mac-only" href="https://realleejeonghoon.github.io/dropfit-download/Dropfit-macOS.zip" data-dl>Download</a>
-    <button class="pill sm copy-only" type="button" data-copy-link>Copy link</button>
+    <button class="pill sm copy-only" type="button" data-copy-link>Send to Mac</button>
   </div>
 </nav>
 
 <div class="first">
 <section class="m-first" aria-label="Dropfit demo and link by email"><div class="wrap">
+    <div class="notice" role="note">
+      <p class="m-tag">Dropfit, the image and PDF converter for&nbsp;Mac</p>
+      <strong>Dropfit is a Mac app.</strong>
+      <span class="nb">Send this link to your Mac</span> <span class="nb">and download it there.</span>
+      <p class="m-send"><button class="pill lg" type="button" data-copy-link>Send to Mac</button></p>
+      <p class="ml-or">Or get the link by email</p>
+      <form class="po" id="mlForm" novalidate style="margin:8px 0 0"><label class="po-field"><span class="sr">Email address</span><input type="email" id="mlEmail" name="email" autocomplete="email" inputmode="email" placeholder="name@example.com" required><button class="pill" type="submit">Email me the link</button></label></form>
+      <p class="ml-msg" id="mlMsg" role="status" aria-live="polite">We send one email with the link and don’t keep your address.</p>
+    </div>
     <div class="m-demo"></div>
     <h2 class="m-title">Drag files onto Dropfit.</h2>
-    <div class="notice" role="note">
-      <strong>Dropfit is a Mac app.</strong>
-      <span class="nb">We’ll email you a link</span> <span class="nb">to open on your Mac.</span>
-      <form class="po" id="mlForm" novalidate style="margin:14px 0 0"><label class="po-field"><span class="sr">Email address</span><input type="email" id="mlEmail" name="email" autocomplete="email" inputmode="email" placeholder="name@example.com" required><button class="pill" type="submit">Email me the link</button></label></form>
-      <p class="ml-msg" id="mlMsg" role="status" aria-live="polite">We send one email with the link and don’t keep your address.</p>
-      <p class="ml-copy"><button type="button" data-copy-link>Or copy the link instead</button></p>
-    </div>
 </div></section>
 <section class="logo-top" aria-label="Dropfit">
   <div class="wrap">
@@ -1144,7 +1149,7 @@
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v9M4 7.5 8 11.5l4-4M2.5 14h11"/></svg>
         Free download
       </a>
-      <button class="pill lg copy-only" type="button" data-copy-link>Copy link for your Mac</button>
+      <button class="pill lg copy-only" type="button" data-copy-link>Send to Mac</button>
     </div>
     <p class="hero-meta"><span class="s-pre">macOS 14 or later · Notarized by Apple</span><span class="s-sale"><span class="nb">Free to use</span> · <span class="nb">14-day Dropfit Pro trial</span> · <span class="nb">macOS 14 or later</span></span></p>
     <div class="notice" role="note">
@@ -1246,7 +1251,7 @@
         </ul>
         <div class="plan-cta">
           <a class="pill lg pill-sub mac-only" href="https://realleejeonghoon.github.io/dropfit-download/Dropfit-macOS.zip" data-dl>Free download</a>
-          <button class="pill lg pill-sub copy-only" type="button" data-copy-link>Copy link for your Mac</button>
+          <button class="pill lg pill-sub copy-only" type="button" data-copy-link>Send to Mac</button>
           <p class="plan-using">You're already using this version</p>
         </div>
         <p class="plan-safe plan-ghost" aria-hidden="true"><span class="nb">Try Dropfit Pro free for 14 days,</span> <span class="nb">no credit card required</span> · <span class="nb">14-day money-back guarantee</span></p>
@@ -1338,7 +1343,7 @@
 
       </div>
       <div class="cta-row copy-only">
-        <button class="pill lg" type="button" data-copy-link>Copy link for your Mac</button>
+        <button class="pill lg" type="button" data-copy-link>Send to Mac</button>
       </div>
     </div>
   </div>
@@ -1387,6 +1392,10 @@
     // 태그가 없으면 들어온 사이트 이름을 'r-' 뒤에 적는다. 브라우저가 넘겨주는 사이트 주소(글 주소·개인 정보 없음)만 쓴다
     var FROM = '', SRC = '';
     try { FROM = (new URLSearchParams(location.search).get('from') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 12); } catch (e) {}
+    // 11/30 휴대폰에서 'Mac으로 보내기'로 보낸 링크는 끝에 k=s(보내기)·k=c(복사) 한 글자가 붙는다. 방문 기록에 그 한 글자만 더하고 주소창에서는 바로 지운다
+    var KMARK = '';
+    try { KMARK = (new URLSearchParams(location.search).get('k') || '').replace(/[^sc]/g, '').slice(0, 1);
+      if (KMARK) { var kq = new URLSearchParams(location.search); kq.delete('k'); history.replaceState(null, '', location.pathname + (kq.toString() ? '?' + kq.toString() : '') + location.hash); } } catch (e) {}
     function siteTag(ref) {
       var h = '';
       try { h = new URL(ref).hostname.toLowerCase(); } catch (e) { return ''; }
@@ -1417,6 +1426,7 @@
       if (!sessionStorage.getItem('dropfit-visit')) {
         sessionStorage.setItem('dropfit-visit', '1');
         var vb = new URLSearchParams({ event: 'visit', src: 'en-' + (SRC || 'kr'), dv: DV, pg: 'en', rg: RG }), VU = 'https://script.google.com/macros/s/AKfycbyh4PCaMhGnR2MqHC5dj_C-kFilK0iX2a5KKrZfWOj4YpLEo8kA7RvDTG0PzrZMUg72tQ/exec';
+        if (KMARK) vb.set('k', KMARK);
         if (!(navigator.sendBeacon && navigator.sendBeacon(VU, vb))) fetch(VU, { method: 'POST', mode: 'no-cors', body: vb, keepalive: true });
       }
     } catch (e) {}
@@ -1468,10 +1478,15 @@
       t.value = text; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
       document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} t.remove();
     }
+    // 11/30 'Mac으로 보내기': 휴대폰·태블릿은 공유 시트(AirDrop·메시지·카카오톡 등)를 열고, 없거나 막히면 링크를 복사한다
+    // 링크 끝 k=s(보내기)·k=c(복사)로 Mac에서 연 방문을 센다. 'copy' 기록에는 how(share·copy)만 더한다
     document.querySelectorAll('[data-copy-link]').forEach(function (b) {
-      b.addEventListener('click', function () { var tag = FROM || (SRC.indexOf('r-') === 0 ? '' : SRC); copy(location.origin + location.pathname + (tag ? '?from=' + tag : ''), 'Link copied');
-        try { var cb = new URLSearchParams({ event: 'copy', src: 'en-' + (SRC || 'kr'), dv: DV, pg: 'en', rg: RG }), CU = 'https://script.google.com/macros/s/AKfycbyh4PCaMhGnR2MqHC5dj_C-kFilK0iX2a5KKrZfWOj4YpLEo8kA7RvDTG0PzrZMUg72tQ/exec';   // 링크 복사 수: 휴대폰→Mac 이어받기 측정
-          if (!(navigator.sendBeacon && navigator.sendBeacon(CU, cb))) fetch(CU, { method: 'POST', mode: 'no-cors', body: cb, keepalive: true }); } catch (e) {}
+      b.addEventListener('click', function () { var tag = FROM || (SRC.indexOf('r-') === 0 ? '' : SRC), base = location.origin + location.pathname + '?' + (tag ? 'from=' + tag + '&' : '');
+        function count(how) { try { var cb = new URLSearchParams({ event: 'copy', src: 'en-' + (SRC || 'kr'), dv: DV, pg: 'en', rg: RG, how: how }), CU = 'https://script.google.com/macros/s/AKfycbyh4PCaMhGnR2MqHC5dj_C-kFilK0iX2a5KKrZfWOj4YpLEo8kA7RvDTG0PzrZMUg72tQ/exec';   // 휴대폰→Mac 이어받기 측정
+          if (!(navigator.sendBeacon && navigator.sendBeacon(CU, cb))) fetch(CU, { method: 'POST', mode: 'no-cors', body: cb, keepalive: true }); } catch (e) {} }
+        function byCopy() { copy(base + 'k=c', 'Link copied'); count('copy'); }
+        if (navigator.share && DV !== 'other') { try { navigator.share({ url: base + 'k=s' }).then(function () { count('share'); }, function (er) { if (!er || er.name !== 'AbortError') byCopy(); }); } catch (e) { byCopy(); } return; }
+        byCopy();
       });
     });
     document.querySelectorAll('[data-copy]').forEach(function (b) {
@@ -1634,7 +1649,7 @@
         if (!(navigator.sendBeacon && navigator.sendBeacon(PU, pb))) fetch(PU, { method: 'POST', mode: 'no-cors', body: pb, keepalive: true }); } catch (e) {} }); }
     if (!nm) return;
     var voice = document.querySelector('.uses .tz-voice'), box = document.querySelector('.m-first .notice');
-    if (voice && box) box.parentNode.insertBefore(voice, box.nextSibling);
+    var mt = document.querySelector('.m-first .m-title'); if (voice && mt) mt.parentNode.insertBefore(voice, mt.nextSibling);   // 11/30 후기는 시연 다음 화면
     var f = document.getElementById('mlForm'), e = document.getElementById('mlEmail'), m = document.getElementById('mlMsg');
     if (!f) return;
     var ua = navigator.userAgent, dv = /iPad|Tablet|Android(?!.*Mobile)/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'tablet' : /iPhone|iPod|Android|Mobile/i.test(ua) ? 'phone' : 'other';
@@ -1677,7 +1692,7 @@
     var nm = document.documentElement.classList.contains('not-mac'), SVG = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg>', list = [];
     function q(s) { return document.querySelector(s); }
     function wrap(els) { els = els.filter(Boolean); if (!els.length) return null; var d = document.createElement('div'); els[0].parentNode.insertBefore(d, els[0]); els.forEach(function (e) { d.appendChild(e); }); return d; }
-    if (nm) { var w = q('.m-first .wrap'); if (w) { list.push(wrap([w.querySelector('.m-demo'), w.querySelector('.m-title')]), wrap([w.querySelector('.notice')]), wrap([w.querySelector('.tz-voice')])); }
+    if (nm) { var w = q('.m-first .wrap'); if (w) { list.push(wrap([w.querySelector('.notice')]), wrap([w.querySelector('.m-demo'), w.querySelector('.m-title')]), wrap([w.querySelector('.tz-voice')])); }
       list.push(wrap([q('.first > .logo-top'), q('.first > .intro')])); }
     else { list.push(q('#uses'), q('.uses-voice')); }
     ['#how', 'section[aria-labelledby="feat-title"]', 'section[aria-labelledby="pricing-title"]', '#faq', '.final'].forEach(function (s) { list.push(q(s)); });
