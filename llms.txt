@@ -27,6 +27,7 @@
 - [Pages·키노트 파일, 받는 사람이 못 열 때](https://dropfit.kr/guide/mac-pages-keynote-pdf/): PDF로 내보내고 한 파일로 묶어 보내기
 - [클라이언트 파일, 변환 사이트에 올려도 될까](https://dropfit.kr/guide/mac-convert-without-upload/): 업로드 없이 맥 안에서 형식 변환·크기 줄이기·PDF 묶기
 - [메일 첨부 25MB 넘을 때: 시안 PDF를 첨부로 보내는 법](https://dropfit.kr/guide/email-attachment-too-large/): Gmail 첨부 합계 25MB, 맥에서 PDF·이미지 줄이기
+- [맥 WebP JPG 변환](https://dropfit.kr/guide/mac-webp-to-jpg/): 웹에서 받은 WebP 이미지를 미리보기·Finder·드롭핏으로 JPG로, 폴더째
 - [PDF 용량 줄이기](https://dropfit.kr/guide/mac-pdf-size/): 10MB·5MB 제출 기준에 맞추는 법, 글자 PDF·스캔본 실제 결과
 - [맥북 이미지 변환](https://dropfit.kr/guide/mac-image-convert/): HEIC·PNG를 JPG로, 여러 장과 폴더째
 - [사진 PDF 변환](https://dropfit.kr/guide/mac-jpg-to-pdf/): 사진 여러 장을 PDF 한 파일로
@@ -90,3 +91,4 @@
 - [PDF結合：サイトにアップロードせずまとめる方法](https://dropfit.kr/ja/guide/pdf-merge/): Mac・Windows、アップロードなし
 - [MacでWebPをJPGに変換する方法（フォルダごと）](https://dropfit.kr/ja/guide/mac-webp-to-jpg/): プレビュー・Finder・Dropfit、フォルダごと一括
 - [Macで画像のサイズを一括変更する方法](https://dropfit.kr/ja/guide/mac-batch-resize/): Finder・プレビュー・Dropfit、幅1080pxなど
+- [MacでPDFを圧縮する方法](https://dropfit.kr/ja/guide/mac-pdf-size/): プレビューのQuartzフィルタとDropfit、10MB・5MB以下に
