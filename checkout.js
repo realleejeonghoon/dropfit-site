@@ -130,7 +130,12 @@
             settings: { displayMode: 'overlay', variant: 'one-page', locale: opts.locale || 'ko' }
           };
           if (plan === 'pro' && discountOn()) o.discountId = discountFor();
-          P.Checkout.open(o);
+          // 팀 기념가(11/30): 원화 결제창일 때만 팀 할인을 붙인다(정액 할인은 통화가 같아야 붙음). 통화는 그 팀 가격 미리보기로 확인
+          var td = plan !== 'pro' && discountOn() && (C.teamDiscount || {})[plan];
+          if (!td) { P.Checkout.open(o); return; }
+          return P.PricePreview({ items: o.items }).then(function (r) {
+            if (r && r.data && r.data.currencyCode === 'KRW') o.discountId = td;
+          }, function () {}).then(function () { P.Checkout.open(o); });
         });
       },
       // Paddle.js를 불러 결제창을 열 준비가 되면 풀립니다(/pro처럼 들어오자마자 여는 페이지용)
