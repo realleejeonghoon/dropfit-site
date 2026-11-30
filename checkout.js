@@ -15,6 +15,21 @@
     return;
   }
 
+  // 친구 소개 결제 혜택(11/30 정훈): ?from=p-<8자>로 들어오면 이 브라우저에 그 태그만 7일 기억한다(개인정보 없음).
+  // 친구가 Dropfit을 받아 써 본 뒤 앱의 'Pro 구입'(?from=app)으로 와도 개인 결제창에 소개 태그를 넘긴다. 팀 결제에는 붙이지 않는다
+  var REF_KEY = 'dropfit-ref', REF_DAYS = 7;
+  try {
+    var ref0 = (new URLSearchParams(location.search).get('from') || '').toLowerCase();
+    if (/^p-[a-z0-9]{8}$/.test(ref0)) localStorage.setItem(REF_KEY, ref0 + ' ' + Date.now());
+  } catch (e) {}
+  function refTag() {
+    try {
+      var v = (localStorage.getItem(REF_KEY) || '').split(' ');
+      if (/^p-[a-z0-9]{8}$/.test(v[0]) && Date.now() - Number(v[1]) < REF_DAYS * 864e5) return v[0];
+    } catch (e) {}
+    return '';
+  }
+
   var SRC = 'https://cdn.paddle.com/paddle/v2/paddle.js';
   var loading = null;
 
@@ -124,9 +139,11 @@
         return load().then(function (P) {
           return plan === 'pro' && discountOn() && !currency ? regular().then(function () { return P; }, function () { return P; }) : P;
         }).then(function (P) {
+          var from = String(opts.from || ''), ref = plan === 'pro' ? refTag() : '';
+          if (ref && from.indexOf(ref) < 0) from = (opts.locale === 'en' ? 'en-' : opts.locale === 'ja' ? 'ja-' : '') + ref;
           var o = {
             items: items(plan),
-            customData: { from: String(opts.from || '').slice(0, 20) },
+            customData: { from: from.slice(0, 20) },
             settings: { displayMode: 'overlay', variant: 'one-page', locale: opts.locale || 'ko' }
           };
           if (plan === 'pro' && discountOn()) o.discountId = discountFor();
