@@ -1601,6 +1601,12 @@
     try { window.DropfitCheckout.open({ locale: 'ko', from: window.__dfSrc || 'dropfit-kr' }).catch(payFail); } catch (x) { payFail(); }
   });
 
+  // 앱의 'Pro 구입…'(?from=app#pricing)에서 오면 가격 칸 위에 개인 결제 창을 바로 엽니다. 닫으면 가격 칸이 그대로 보입니다 (2026-11-30 정훈 님 '부드럽게 결제로')
+  document.addEventListener('DOMContentLoaded', function () {
+    if (!/[?&]from=app(&|$)/.test(location.search) || location.hash !== '#pricing' || !window.DropfitCheckout) return;
+    try { window.DropfitCheckout.open({ locale: 'ko', from: window.__dfSrc || 'app' }).catch(function () {}); } catch (x) {}
+  });
+
   // 결제 완료: 결제창을 닫고 완료 카드를 띄운 뒤, 키가 준비되면 [Dropfit 열기]를 켠다
   function setWaiting() { act.hidden = false; act.disabled = true; act.textContent = 'Pro 키를 준비하는 중…'; act.onclick = null; }
   function setReady(url) { act.disabled = false; act.textContent = 'Dropfit 열기'; act.onclick = function () { location.href = url; }; }
