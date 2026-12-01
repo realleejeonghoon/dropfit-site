@@ -62,6 +62,7 @@
 - [They can’t open your Pages or Keynote file?](https://dropfit.kr/en/guide/mac-pages-keynote-pdf/): export to PDF and send one combined file
 - [Uploading client files to an online converter?](https://dropfit.kr/en/guide/mac-convert-without-upload/): convert, resize, and combine into a PDF on your Mac without uploading
 - [Email attachment over 25 MB?](https://dropfit.kr/en/guide/email-attachment-too-large/): Gmail’s 25 MB total, shrink PDFs and images on your Mac
+- [Convert WebP to JPG on Mac](https://dropfit.kr/en/guide/mac-webp-to-jpg/): WebP images saved from the web to JPG with Preview, Finder or Dropfit, whole folders at once
 - [How to reduce PDF file size on Mac](https://dropfit.kr/en/guide/mac-pdf-size/): hit 10 MB or 5 MB, real results
 - [How to convert images on Mac](https://dropfit.kr/en/guide/mac-image-convert/): HEIC and PNG to JPG in bulk
 - [How to convert photos to PDF on Mac](https://dropfit.kr/en/guide/mac-jpg-to-pdf/)
