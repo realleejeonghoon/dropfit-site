@@ -519,7 +519,7 @@
   .df-card .df-doc { width: 58px; filter: drop-shadow(0 5px 12px rgba(18, 28, 45, .16)); }
   .df-card .df-folder { width: 92px; filter: drop-shadow(0 5px 12px rgba(18, 28, 45, .14)); }
   .df-card span { font-size: 12px; line-height: 1.45; padding: 1px 8px; border-radius: 5px; white-space: nowrap; color: #1d1d1f; background: rgba(255, 255, 255, .94); box-shadow: 0 0 0 .5px rgba(18, 28, 45, .06); }
-  .df-card.new span { background: var(--sky-deep); color: #fff; box-shadow: none; }
+  .df-card.new span { background: #cce1f5; color: #3c608a; box-shadow: none; }
   .df-card span small { display: block; text-align: center; font-size: 10.5px; opacity: .72; }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; }
@@ -1150,6 +1150,9 @@
   .ml-copy { margin: 6px 0 0; font-size: 13px; }
   .m-tag { margin: 0 0 10px; font-size: 13px; color: var(--ink-3); }   /* 11/30 휴대폰 첫 화면: Mac으로 보내기를 맨 앞에 */
   .m-send { margin: 16px 0 0; } .m-send .pill { width: 100%; justify-content: center; }
+  /* 12/2 정훈 결정(디자인 검증 L1): 휴대폰 카드 메일 칸은 언어와 관계없이 단추를 아래 줄 전체 폭으로(위 'Mac으로 보내기'와 같은 격자) */
+  .m-first .po-field input[type=email] { padding-right: 20px !important; }
+  .m-first .po-field .pill { position: static; display: block; width: 100%; height: 44px; margin-top: 8px; }
   .ml-or { margin: 18px 0 0; font-size: 13px; color: var(--ink-3); }
   .ml-copy button { background: none; border: 0; padding: 0; font: inherit; color: var(--ink-2); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
   .not-mac .m-first .tz-voice { margin: 30px auto 0; opacity: 1; transform: none; }
