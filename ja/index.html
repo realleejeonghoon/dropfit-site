@@ -376,6 +376,7 @@
     display: flex; align-items: center; justify-content: center; }
   .df-cropc b { font-size: 12px; font-weight: 600; letter-spacing: .8px; color: #3c608a; }
   .df-card .ph.crop { width: 55px; background-size: 92px 68px; background-position: center; }
+  .df-card .ph.wm { position: relative; overflow: hidden; } .df-card .ph.wm::after { content: "© STUDIO"; position: absolute; right: 5px; bottom: 3px; font: 600 8px/1 -apple-system, sans-serif; letter-spacing: .06em; color: rgba(255, 255, 255, .92); text-shadow: 0 1px 2px rgba(0, 0, 0, .35); }   /* 2.0 워터마크 장면 결과 사진(앱 첫 실행 영상과 같음) */
   .df-file .ph.crop { width: 36px; background-size: 60px 41px; background-position: center; }
   .df-cw { width: 684px; height: 512px; border-radius: 11px; overflow: hidden; background: #f6f6f8; transform-origin: 342px 256px; z-index: 7;
     opacity: 0; visibility: hidden; color: #2c2c2e; font-size: 11.5px; letter-spacing: 0;
@@ -1286,7 +1287,7 @@
         </div>
         <div class="pp after">
           <p class="pp-k">Dropfit</p>
-          <div class="df-cta pp-cta" id="dfCta" role="group" aria-roledescription="slides" aria-label="Dropfitでできることを場面ごとに見せるアニメーション：1枚、複数、フォルダごと、1つのPDF、切り抜き"></div>
+          <div class="df-cta pp-cta" id="dfCta" role="group" aria-roledescription="slides" aria-label="Dropfitでできることを場面ごとに見せるアニメーション：1枚、複数、フォルダごと、1つのPDF、切り抜き、サブフォルダまで変換、透かし、新しいスロット"></div>
           <p class="pp-n"><span class="nb">ドラッグして、</span><span class="nb">おわり。</span><span class="nb">元のファイルはそのまま。</span></p>
         </div>
       </div>
@@ -1569,7 +1570,7 @@
   })();
 </script>
 <script src="../logo.js?v=2" defer></script>
-<script src="demo.js?v=21" defer></script>
+<script src="demo.js?v=22" defer></script>
 
 <aside class="dl-card" id="paidCard" aria-label="購入完了">
   <button class="dl-x" type="button" aria-label="閉じる" data-paid-close><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 2l8 8M10 2 2 10"/></svg></button>
