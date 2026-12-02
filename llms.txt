@@ -93,3 +93,4 @@
 - [MacでWebPをJPGに変換する方法（フォルダごと）](https://dropfit.kr/ja/guide/mac-webp-to-jpg/): プレビュー・Finder・Dropfit、フォルダごと一括
 - [Macで画像のサイズを一括変更する方法](https://dropfit.kr/ja/guide/mac-batch-resize/): Finder・プレビュー・Dropfit、幅1080pxなど
 - [MacでPDFを圧縮する方法](https://dropfit.kr/ja/guide/mac-pdf-size/): プレビューのQuartzフィルタとDropfit、10MB・5MB以下に
+- [MacでPDFをJPGに変換](https://dropfit.kr/ja/guide/mac-pdf-to-jpg/): PDFの全ページをまとめてJPGに、プレビューとDropfit、アップロードなし
