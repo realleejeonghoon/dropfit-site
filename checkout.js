@@ -22,6 +22,20 @@
     var ref0 = (new URLSearchParams(location.search).get('from') || '').toLowerCase();
     if (/^p-[a-z0-9]{8}$/.test(ref0)) localStorage.setItem(REF_KEY, ref0 + ' ' + Date.now());
   } catch (e) {}
+  // 앰배서더 리워드(12/3 정훈): ?from=uni-…/amb-…(12자)로 들어오면 이 브라우저에 그 태그만 14일 기억한다(개인정보 없음).
+  // 친구가 링크로 들어와 내려받고 7일 체험 뒤 앱의 'Pro 구입'(?from=app)으로 사도 앰배서더 태그를 넘긴다. 친구 소개(p-) 태그가 있으면 그쪽이 먼저
+  var AMB_KEY = 'dropfit-amb', AMB_DAYS = 14, AMB_RE = /^(uni|amb)-[a-z0-9-]{2,8}$/;
+  try {
+    var amb0 = (new URLSearchParams(location.search).get('from') || '').toLowerCase();
+    if (AMB_RE.test(amb0)) localStorage.setItem(AMB_KEY, amb0 + ' ' + Date.now());
+  } catch (e) {}
+  function ambTag() {
+    try {
+      var v = (localStorage.getItem(AMB_KEY) || '').split(' ');
+      if (AMB_RE.test(v[0]) && Date.now() - Number(v[1]) < AMB_DAYS * 864e5) return v[0];
+    } catch (e) {}
+    return '';
+  }
   function refTag() {
     try {
       var v = (localStorage.getItem(REF_KEY) || '').split(' ');
@@ -141,6 +155,8 @@
         }).then(function (P) {
           var from = String(opts.from || ''), ref = plan === 'pro' ? refTag() : '';
           if (ref && from.indexOf(ref) < 0) from = (opts.locale === 'en' ? 'en-' : opts.locale === 'ja' ? 'ja-' : '') + ref;
+          var amb = plan === 'pro' && !ref ? ambTag() : '';
+          if (amb && from.indexOf(amb) < 0) from = (opts.locale === 'en' ? 'en-' : opts.locale === 'ja' ? 'ja-' : '') + amb;
           var o = {
             items: items(plan),
             customData: { from: from.slice(0, 20) },
