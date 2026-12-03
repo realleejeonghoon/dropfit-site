@@ -635,7 +635,7 @@
       p.dim.to(t, idx >= 0 && i !== idx ? 1 : 0, Motion.hover);
     });
     o.thumbVeil.to(t, idx >= 0 ? 0.62 : 0.12, Motion.hover);
-    if (idx >= 0) o.hlText.to(t, FORMATS[idx][0]);
+    if (idx >= 0) o.hlText.to(t, this.fmtName || FORMATS[idx][0]);
     o.hl.to(t, idx >= 0 ? 1 : 0, Motion.hover);
     o.scale.to(t, idx >= 0 ? 0.98 : 1.02, Motion.orb);
     if (this.hint) {
@@ -947,7 +947,7 @@
       st.host.style.height = (H * spec.s).toFixed(1) + 'px';
       var cy = mob ? 200 : 180;
       var X = mob ? 185 : 340, CS = mob ? 0.8 : 1, ARC = mob ? 130 : 170;
-      var CAPS = ['1枚', 'まとめて', 'フォルダごと', '1つのPDFに', '切り抜き', 'プリセットにドラッグ'];
+      var CAPS = ['1枚', 'まとめて', 'フォルダごと', '1つのPDFに', '切り抜き', 'プリセットにドラッグ'].concat(["サブフォルダまで変換", "透かし", "新しいスロット"]);
       var N = CAPS.length, SLIDE = 1.0;
       var strip = el('div', 'df-strip', root), shift = new P(0);
       strip.style.width = (W * (N + 1)) + 'px'; strip.style.height = H + 'px';
@@ -1006,7 +1006,7 @@
       }
       var t = 0, idx = 0;
       // 장면 i의 원본은 칸이 들어오는 동안 이미 놓여 있다(첫 장면만 제자리에서 나타남)
-      function scene(pn, items, outs, fmt, disabled, count, folder, sub, crop, pre) {
+      function scene(pn, items, outs, fmt, disabled, count, folder, sub, crop, pre, fname) {
         var c = pn.c, app = pn.app, hole = { x: c.x, y: c.y - 4 };
         var src = items.map(function (f) { return card(f); });
         src.forEach(function (o) { if (idx === 0) o.op.to(t, 1, ease(EO, 0.5)); else o.op.to(t - SLIDE, 1); });
@@ -1026,7 +1026,7 @@
           pn.orb.crop.to(th, 1, Motion.hover); pn.orb.scale.to(th, 1.05, Motion.orb);
         } else { app.hover(th, fmt); if (pn.pill && app.hint) app.hint.hov.to(th, pn.pill); }
         if (sub) { th += 0.7; app.hover(th, fmt, 'c'); }   // PDF: 보조 칸이 펼쳐진 뒤 '합치기'에 놓는다
-        var r = crop ? cropWin(pn, th + 0.65) : app.drop(th + 0.65, FORMATS[fmt][0], count, outs.length);
+        var r = crop ? cropWin(pn, th + 0.65) : app.drop(th + 0.65, fname || FORMATS[fmt][0], count, outs.length);
         outs.forEach(function (f, i) {
           var o = card(f, true); flight(o, hole, f.pos, CS * 0.4, CS);
           var dd = (folder ? r.start : r.finish[Math.round((i + 1) / outs.length * count) - 1]) + 0.05 + i * 0.12;
@@ -1118,7 +1118,10 @@
       // 1.0 프리셋 칸 6개(시안 v10): 첫 칸이 12시, 시계 방향. 알약은 앱 hintText와 같은 글자
       var p5 = panel(5, ['商品写真', 'パスポート', '証明写真', 'JPG', 'PNG', 'PDF'], null, true);
       p5.pill = '商品写真 · JPG · 2MB';
-      panel(6);   // 처음과 같은 빈 화면
+      // 2.0 새 기능 장면(빌드 54 첫 실행 영상과 같음): 기본 장면 뒤에 붙이고 마지막은 처음과 같은 빈 화면
+      var FN = {"ring": ["PDF", "PNG", "透かし", "圧縮", "切り抜き", "JPG"], "items": [{"k": "sub", "slot": 5, "fmt": "JPG", "count": 24, "t": "サブフォルダまで変換", "pill": "JPGに変換・サブフォルダ3個", "a": "イベント<small>サブフォルダ3個</small>", "b": "イベント (JPG)<small>サブフォルダ3個そのまま</small>"}, {"k": "wm", "slot": 2, "fmt": "HEIC", "count": 1, "t": "透かし", "pill": "透かしを入れる", "a": "海.heic", "b": "海 (透かし).heic"}, {"k": "zip", "slot": 3, "fmt": "JPG", "count": 1, "t": "新しいスロット", "pill": "1MB以下に圧縮", "a": "商品.heic<small>4.2MB</small>", "b": "商品.jpg<small>1MB以下</small>"}]};
+      var fps = FN.items.map(function (n, i) { var p = panel(6 + i, FN.ring, null, true); p.pill = n.pill; p.app.fmtName = n.fmt; return p; });
+      panel(6 + fps.length);   // 처음과 같은 빈 화면
 
       scene(p0, row(p0.c, ['旅行'], -1, '.heic'), row(p0.c, ['旅行'], 1, '.png'), 1, 2, 1);
       next();
@@ -1139,6 +1142,13 @@
       next();
 
 
+      FN.items.forEach(function (n, i) {
+        var pn = fps[i], L = { x: pn.c.x - X, y: pn.c.y + 30 }, R = { x: pn.c.x + X, y: pn.c.y + 30 };
+        var a = n.k === 'sub' ? { name: n.a, folder: true, pos: L } : { name: n.a, photo: n.k === 'wm' ? 'p0' : 'p1', pos: L };
+        var b = n.k === 'sub' ? { name: n.b, folder: true, pos: R } : { name: n.b, photo: n.k === 'wm' ? 'p0 wm' : 'p1', pos: R };
+        scene(pn, [a], [b], n.slot, -1, n.count, n.k === 'sub', false, false, null, n.fmt);
+        next();
+      });
       sc.forEach(st.add, st);
       st.add({ render: function (T) {
         var x = shift.at(T);
