@@ -94,3 +94,4 @@
 - [Macで画像のサイズを一括変更する方法](https://dropfit.kr/ja/guide/mac-batch-resize/): Finder・プレビュー・Dropfit、幅1080pxなど
 - [MacでPDFを圧縮する方法](https://dropfit.kr/ja/guide/mac-pdf-size/): プレビューのQuartzフィルタとDropfit、10MB・5MB以下に
 - [MacでPDFをJPGに変換](https://dropfit.kr/ja/guide/mac-pdf-to-jpg/): PDFの全ページをまとめてJPGに、プレビューとDropfit、アップロードなし
+- [Macで写真をPDFにする](https://dropfit.kr/ja/guide/mac-jpg-to-pdf/): 複数の写真を1つのPDFに、Finder・プレビュー・Dropfit、HEICもそのまま、アップロードなし

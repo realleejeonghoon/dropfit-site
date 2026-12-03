@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Macで写真をPDFにする方法（複数枚を1つのPDFに・アップロードなし）</title>
+<meta name="description" content="撮影したラフや現場写真を「PDF1つで送って」と言われたとき、Macで複数の写真を1つのPDFにする方法。Finder・プレビュー（無料）と、順番と名前を一度に決めるDropfit for Mac（無料）。iPhoneのHEICもそのまま、アップロードなし。">
+<meta name="theme-color" content="#fbfbfd">
+<link rel="canonical" href="https://dropfit.kr/ja/guide/mac-jpg-to-pdf/">
+<link rel="alternate" hreflang="ko" href="https://dropfit.kr/guide/mac-jpg-to-pdf/">
+<link rel="alternate" hreflang="en" href="https://dropfit.kr/en/guide/mac-jpg-to-pdf/">
+<link rel="alternate" hreflang="ja" href="https://dropfit.kr/ja/guide/mac-jpg-to-pdf/">
+<link rel="alternate" hreflang="x-default" href="https://dropfit.kr/guide/mac-jpg-to-pdf/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dropfit">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://dropfit.kr/ja/guide/mac-jpg-to-pdf/">
+<meta property="og:title" content="Macで写真をPDFにする方法（複数枚を1つのPDFに・アップロードなし）">
+<meta property="og:description" content="Macで写真を1つのPDFに。Finder・プレビュー・アプリを比較、アップロードなし。">
+<meta property="og:image" content="https://dropfit.kr/assets/og-ja.png">
+<link rel="stylesheet" href="../../../fonts/pretendardvariable-dynamic-subset.css">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/ja/guide/mac-jpg-to-pdf/#article",
+      "headline": "Macで写真をPDFにする方法（複数枚を1つのPDFに・アップロードなし）",
+      "description": "撮影したラフや現場写真を「PDF1つで送って」と言われたとき、Macで複数の写真を1つのPDFにする方法。Finder・プレビュー（無料）と、順番と名前を一度に決めるDropfit for Mac（無料）。iPhoneのHEICもそのまま、アップロードなし。",
+      "inLanguage": "ja-JP",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "mainEntityOfPage": "https://dropfit.kr/ja/guide/mac-jpg-to-pdf/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/ja/guide/mac-jpg-to-pdf/#faq",
+      "inLanguage": "ja-JP",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "iPhoneのHEIC写真をそのままPDFにできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "できます。FinderのPDFを作成、プレビュー、DropfitのどれもHEICの写真をJPGに変換せずにPDFにできます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "写真の順番は決められますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "FinderのPDFを作成には順番の画面がないので、ファイル名に番号を付けます。プレビューではサムネールを、Dropfitでは順番の画面で写真をドラッグするか名前順に並べます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Macで写真を無料でPDFにできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "できます。Finderとプレビューは無料の標準機能で、Dropfit for MacのPDF結合も無料です。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dropfit ガイド",
+          "item": "https://dropfit.kr/ja/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Macで写真をPDFにする方法（複数枚を1つのPDFに・アップロードなし）",
+          "item": "https://dropfit.kr/ja/guide/mac-jpg-to-pdf/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  /* 랜딩(index.html)·약관과 같은 글꼴·색·여백. 읽기 전용 한 단 문서 */
+  :root {
+    --ink: #1d1d1f;
+    --ink-2: #6e6e73;
+    --ink-3: #86868b;
+    --link: #3c608a;
+    --line: #d2d2d7;
+    --paper: #fbfbfd;
+    --soft: #f5f5f7;
+    --note: #f2f6fb;
+    --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: #fff; color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.65; letter-spacing: -0.01em;
+    -webkit-font-smoothing: antialiased; word-break: normal; overflow-wrap: break-word; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { width: min(720px, 100% - 48px); margin: 0 auto; }
+  .nav { position: sticky; top: 0; z-index: 10; background: rgba(255, 255, 255, .78); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid rgba(0, 0, 0, .08); }
+  .nav .wrap { height: 48px; display: flex; align-items: center; }
+  .brand { display: flex; align-items: center; gap: 8px; color: var(--ink); font-weight: 600; font-size: 15px; }
+  .brand:hover { text-decoration: none; }
+  .brand img { width: 22px; height: 22px; filter: drop-shadow(0 0 .5px rgba(18,28,45,.22)) drop-shadow(0 1px 1.5px rgba(18,28,45,.12)); }
+  main { padding: 56px 0 96px; }
+  .crumb { font-size: 14px; color: var(--ink-2); margin: 0 0 10px; }
+  h1 { font-size: clamp(30px, 4.2vw, 40px); line-height: 1.2; font-weight: 600; letter-spacing: -0.03em; margin: 0; }
+  .meta { color: var(--ink-2); font-size: 14px; margin: 10px 0 0; }
+  .answer { background: var(--soft); border-radius: 16px; padding: 20px 22px; margin: 28px 0 8px; }
+  .answer p { margin: 0; }
+  h2 { font-size: 21px; line-height: 1.3; font-weight: 600; letter-spacing: -0.02em; margin: 52px 0 14px; }
+  p { margin: 0 0 12px; }
+  ol, ul { padding-left: 1.3em; margin: 10px 0 14px; }
+  li { margin: 6px 0; }
+  b { font-weight: 600; }
+  figure { margin: 20px 0; }
+  figure video { display: block; width: min(100%, 400px); height: auto; margin: 0 auto; border-radius: 12px; background: var(--soft); }
+  figure img { display: block; width: 100%; height: auto; border-radius: 12px; background: var(--soft); }
+  figure.portrait img { width: min(100%, 400px); margin: 0 auto; }
+  figcaption { margin-top: 8px; font-size: 13px; color: var(--ink-3); text-align: center; }
+  .table { overflow-x: auto; margin: 16px 0 8px; -webkit-overflow-scrolling: touch; }
+  table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+  th, td { text-align: left; vertical-align: top; padding: 12px 16px 12px 0; border-bottom: 1px solid #e5e5ea; }
+  th { font-size: 13px; font-weight: 600; color: var(--ink-2); border-bottom-color: var(--line); white-space: nowrap; }
+  td:first-child { font-weight: 600; white-space: nowrap; }
+  tr.us td { background: var(--note); }
+  .cta { margin-top: 56px; padding-top: 28px; border-top: 1px solid #e5e5ea; }
+  .cta p { margin: 0 0 4px; }
+  .pill { display: inline-flex; align-items: center; justify-content: center; margin-top: 16px; padding: 11px 24px; border-radius: 980px;
+    background: linear-gradient(180deg, #cce1f5, #a3c4e6); color: #3c608a; font-weight: 500; white-space: nowrap;
+    box-shadow: 0 .5px 1.2px rgba(18, 28, 45, .12), 0 4px 12px rgba(18, 28, 45, .08); transition: box-shadow .25s; }
+  .pill:hover { text-decoration: none; box-shadow: 0 .5px 1.2px rgba(18, 28, 45, .14), 0 6px 16px rgba(18, 28, 45, .11); }
+  .src { font-size: 13px; color: var(--ink-3); margin-top: 40px; }
+  .nb { white-space: nowrap; }
+  footer { background: var(--paper); color: var(--ink-3); font-size: 12px; padding: 20px 0 32px; }
+  footer .wrap { display: flex; gap: 12px; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 16px; }
+  footer a { color: var(--ink-2); }
+  footer nav { display: flex; gap: 12px; flex-wrap: wrap; }
+  h1, h2, h3 { text-wrap: balance; }
+  p, li, td, figcaption { text-wrap: pretty; }
+  body, body * { word-break: normal !important; line-break: strict; }
+  .nb { white-space: nowrap; }
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="メインメニュー">
+  <div class="wrap">
+    <a class="brand" href="/ja/"><img src="/assets/icon-128.png" alt="">Dropfit</a>
+  </div>
+</nav>
+<main class="wrap">
+  <p class="crumb"><a href="/ja/guide/">Dropfit ガイド</a></p>
+  <h1>Macで写真を<span class="nb">PDFにする方法</span><span class="nb">（複数枚を</span><span class="nb">1つのPDFに）</span></h1>
+  <p class="meta">2026年12月 · macOS 14以降</p>
+  <div class="answer"><p>Macで複数の写真を1つのPDFにするなら、Finderで写真を選び、Controlキーを押しながらクリックして<b>クイックアクション → PDFを作成</b>を選びます。iPhoneのHEICもそのまま使えます。1枚ずつ確かめて順番を決めるならプレビュー、順番とファイル名を一度に決めるならアプリが速いです。どの方法も写真をアップロードしません。</p></div>
+  <p>打ち合わせで描いたラフや撮影現場の写真を、クライアントから「PDF1つにまとめて送ってください」と頼まれる。写真が10枚あると、添付のたびに順番が崩れたり、1枚だけ抜けたりします。変換サイトなら一度でできますが、公開前の案件の写真を知らないサーバーに上げるのは避けたいところです。</p>
+  <h2>まず：写真をMacに移す</h2>
+  <p>AirDropで送れば十分です。iPhoneの写真がHEICのまま届いても、下の3つの方法はどれもHEICから直接PDFを作れます。</p>
+  <h2>1. Finderの<span class="nb">クイックアクション</span><span class="nb">（数枚をすぐに）</span></h2>
+  <ol>
+    <li>Finderで、まとめたい写真をすべて選びます。</li>
+    <li>Controlキーを押しながらクリックし、クイックアクション → PDFを作成を選びます。</li>
+    <li>1つのPDFが同じフォルダにできます。</li>
+  </ol>
+  <p>順番を変える画面はありません。順番が大事なときは、先にファイル名の頭に01、02…と付けておきます。</p>
+  <h2>2. プレビュー（1枚ずつ確かめる）</h2>
+  <ol>
+    <li>写真をすべて選んでプレビューで開きます。</li>
+    <li>左のサムネールをドラッグして順番を変えます。</li>
+    <li>サムネールをすべて選び（⌘A）、ファイル → プリントを選び、左下のPDF → PDFとして保存を選びます。</li>
+  </ol>
+  <p>枚数が多いと手順が多くなります。</p>
+  <h2>3. <span class="nb">順番と名前を一度に：</span><span class="nb">Dropfit for Mac</span></h2>
+  <p>Dropfit for Macは私が作っている、デスクトップに円として置かれる小さなアプリです。</p>
+  <figure>
+    <video src="/assets/guide/pdf-merge-ja.mp4" poster="/assets/guide/pdf-merge-ja.jpg" width="720" height="900" autoplay muted loop playsinline preload="metadata" aria-label="Dropfitの円の「PDF」に写真2枚をドラッグして、1つのPDFにまとめる様子"></video>
+    <figcaption>写真を円のPDFの上で離すと、<span class="nb">1つのPDFにまとまります。</span></figcaption>
+  </figure>
+  <ol>
+    <li>写真を選び、円のPDFの上にドラッグします。</li>
+    <li>順番の画面で、写真をドラッグして並べ替えるか、名前順に並べます。</li>
+    <li>ファイル名を入力してReturnキーを押します。1つのPDFが最初の写真の隣に保存されます。</li>
+  </ol>
+  <p>写真は1枚が1ページになり、元の向きのままです。すでにあるPDFの後ろに写真を足すように、写真とPDFを混ぜることもできます。PDFの結合は無料で、登録も回数制限もありません。</p>
+<p class="meta">Macの言語が日本語なら、アプリも日本語で表示されます（バージョン1.0.1以降）。</p>
+  <h2>比較</h2>
+  <div class="table"><table>
+    <thead><tr><th>方法</th><th>料金</th><th>順番</th><th>写真とPDFを混ぜる</th><th>アップロード</th></tr></thead>
+    <tbody>
+      <tr><td>Finder PDFを作成</td><td>無料（標準機能）</td><td>ファイル名の順</td><td>できる</td><td>なし</td></tr>
+      <tr><td>プレビュー</td><td>無料（標準機能）</td><td>サムネールをドラッグ</td><td>手間がかかる</td><td>なし</td></tr>
+      <tr class="us"><td>Dropfit for Mac</td><td>無料</td><td>画面でドラッグ・名前順</td><td>できる</td><td>なし</td></tr>
+      <tr><td>変換サイト</td><td>多くは無料（制限あり）</td><td>多くはできる</td><td>サイトによる</td><td>サーバーにアップロード</td></tr>
+    </tbody>
+  </table></div>
+  <p>数枚で順番を気にしないならFinder、1枚ずつ確かめるならプレビュー、写真をよくPDFにまとめて送るならアプリが速いです。できたPDFが大きすぎて送れないときは、<a href="/ja/guide/mac-pdf-size/">MacでPDFを圧縮する方法</a>を見てください。</p>
+  <h2>よくある質問</h2>
+  <h3>iPhoneのHEIC写真をそのままPDFにできますか？</h3>
+  <p>できます。FinderのPDFを作成、プレビュー、DropfitのどれもHEICの写真をJPGに変換せずにPDFにできます。</p>
+  <h3>写真の順番は決められますか？</h3>
+  <p>FinderのPDFを作成には順番の画面がないので、ファイル名に番号を付けます。プレビューではサムネールを、Dropfitでは順番の画面で写真をドラッグするか名前順に並べます。</p>
+  <h3>Macで写真を無料でPDFにできますか？</h3>
+  <p>できます。Finderとプレビューは無料の標準機能で、Dropfit for MacのPDF結合も無料です。</p>
+  <h2>関連ガイド</h2>
+  <ul>
+    <li><a href="/ja/guide/mac-pdf-merge/">MacでPDFを結合する方法</a></li>
+    <li><a href="/ja/guide/mac-pdf-size/">MacでPDFを圧縮する方法（10MB・5MB以下に）</a></li>
+    <li><a href="/ja/guide/mac-heic-to-jpg/">MacでHEICをJPGに変換する方法</a></li>
+  </ul>
+  <div class="cta">
+    <p><b>Dropfit for Mac</b> · PDFの結合は無料</p>
+    <p class="meta">macOS 14以降 · Apple シリコン・Intel</p>
+    <a class="pill" href="https://dropfit.kr/ja/?from=j-jpgpdf">Dropfit for Macを見る</a>
+  </div>
+  <p class="src">出典：Apple Mac ユーザガイド（Finderのクイックアクション）、Apple プレビューユーザガイド（PDF）。Dropfitの動作は2026年11月24日に確認。2026年12月3日確認。</p>
+</main>
+<footer>
+  <div class="wrap">
+    <a href="/ja/">Dropfit</a>
+    <nav><a href="/en/terms.html">利用規約</a> <a href="/en/refund.html">返金ポリシー</a> <a href="/en/privacy.html">プライバシーポリシー</a> <a href="/ja/tokusho.html">特定商取引法に基づく表記</a> <a href="/guide/mac-jpg-to-pdf/" hreflang="ko" lang="ko" data-ko>한국어</a></nav>
+  </div>
+</footer>
+<script>document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('[data-ko]'))try{localStorage.setItem('dropfit-lang','ko')}catch(x){}});</script>
+</body>
+</html>
