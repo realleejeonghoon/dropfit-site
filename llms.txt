@@ -95,3 +95,4 @@
 - [MacでPDFを圧縮する方法](https://dropfit.kr/ja/guide/mac-pdf-size/): プレビューのQuartzフィルタとDropfit、10MB・5MB以下に
 - [MacでPDFをJPGに変換](https://dropfit.kr/ja/guide/mac-pdf-to-jpg/): PDFの全ページをまとめてJPGに、プレビューとDropfit、アップロードなし
 - [Macで写真をPDFにする](https://dropfit.kr/ja/guide/mac-jpg-to-pdf/): 複数の写真を1つのPDFに、Finder・プレビュー・Dropfit、HEICもそのまま、アップロードなし
+- [MacでPDFを分割する](https://dropfit.kr/ja/guide/mac-pdf-split/): 1つのPDFをページごとのPDFに、プレビューで数ページ取り出す方法とDropfitで全ページを一度に、アップロードなし

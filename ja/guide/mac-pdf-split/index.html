@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MacでPDFをページごとに分割する方法（1ページずつのPDFに・アップロードなし）</title>
+<meta name="description" content="まとめてスキャンした書類や何ページもある提案書を、1ページずつのPDFに分けたいときに。プレビュー（無料）でページを取り出す方法と、全ページを一度にページごとのPDFにするDropfit for Mac（無料）。アップロードなし。">
+<meta name="theme-color" content="#fbfbfd">
+<link rel="canonical" href="https://dropfit.kr/ja/guide/mac-pdf-split/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dropfit">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://dropfit.kr/ja/guide/mac-pdf-split/">
+<meta property="og:title" content="MacでPDFをページごとに分割する方法（1ページずつのPDFに・アップロードなし）">
+<meta property="og:description" content="MacでPDFをページごとに分割。プレビューとアプリを比較、アップロードなし。">
+<meta property="og:image" content="https://dropfit.kr/assets/og-ja.png">
+<link rel="stylesheet" href="../../../fonts/pretendardvariable-dynamic-subset.css">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/ja/guide/mac-pdf-split/#article",
+      "headline": "MacでPDFをページごとに分割する方法（1ページずつのPDFに・アップロードなし）",
+      "description": "まとめてスキャンした書類や何ページもある提案書を、1ページずつのPDFに分けたいときに。プレビュー（無料）でページを取り出す方法と、全ページを一度にページごとのPDFにするDropfit for Mac（無料）。アップロードなし。",
+      "inLanguage": "ja-JP",
+      "datePublished": "2026-11-24",
+      "dateModified": "2026-11-24",
+      "mainEntityOfPage": "https://dropfit.kr/ja/guide/mac-pdf-split/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/ja/guide/mac-pdf-split/#faq",
+      "inLanguage": "ja-JP",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "MacでPDFを無料で分割できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "できます。プレビューは無料の標準アプリで、Dropfit for MacのPDF分割も無料です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "特定のページだけを取り出せますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "プレビューで、取り出したいページのサムネールをデスクトップにドラッグします。Dropfitは全ページを1ページずつのPDFにします。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "分割すると画質は落ちますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dropfitはページを画像にせずPDFのまま分けるので、文字や線はそのままです。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dropfit ガイド",
+          "item": "https://dropfit.kr/ja/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MacでPDFをページごとに分割する方法（1ページずつのPDFに・アップロードなし）",
+          "item": "https://dropfit.kr/ja/guide/mac-pdf-split/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  /* 랜딩(index.html)·약관과 같은 글꼴·색·여백. 읽기 전용 한 단 문서 */
+  :root {
+    --ink: #1d1d1f;
+    --ink-2: #6e6e73;
+    --ink-3: #86868b;
+    --link: #3c608a;
+    --line: #d2d2d7;
+    --paper: #fbfbfd;
+    --soft: #f5f5f7;
+    --note: #f2f6fb;
+    --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: #fff; color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.65; letter-spacing: -0.01em;
+    -webkit-font-smoothing: antialiased; word-break: normal; overflow-wrap: break-word; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { width: min(720px, 100% - 48px); margin: 0 auto; }
+  .nav { position: sticky; top: 0; z-index: 10; background: rgba(255, 255, 255, .78); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid rgba(0, 0, 0, .08); }
+  .nav .wrap { height: 48px; display: flex; align-items: center; }
+  .brand { display: flex; align-items: center; gap: 8px; color: var(--ink); font-weight: 600; font-size: 15px; }
+  .brand:hover { text-decoration: none; }
+  .brand img { width: 22px; height: 22px; filter: drop-shadow(0 0 .5px rgba(18,28,45,.22)) drop-shadow(0 1px 1.5px rgba(18,28,45,.12)); }
+  main { padding: 56px 0 96px; }
+  .crumb { font-size: 14px; color: var(--ink-2); margin: 0 0 10px; }
+  h1 { font-size: clamp(30px, 4.2vw, 40px); line-height: 1.2; font-weight: 600; letter-spacing: -0.03em; margin: 0; }
+  .meta { color: var(--ink-2); font-size: 14px; margin: 10px 0 0; }
+  .answer { background: var(--soft); border-radius: 16px; padding: 20px 22px; margin: 28px 0 8px; }
+  .answer p { margin: 0; }
+  h2 { font-size: 21px; line-height: 1.3; font-weight: 600; letter-spacing: -0.02em; margin: 52px 0 14px; }
+  p { margin: 0 0 12px; }
+  ol, ul { padding-left: 1.3em; margin: 10px 0 14px; }
+  li { margin: 6px 0; }
+  b { font-weight: 600; }
+  figure { margin: 20px 0; }
+  figure video { display: block; width: min(100%, 400px); height: auto; margin: 0 auto; border-radius: 12px; background: var(--soft); }
+  figure img { display: block; width: 100%; height: auto; border-radius: 12px; background: var(--soft); }
+  figure.portrait img { width: min(100%, 400px); margin: 0 auto; }
+  figcaption { margin-top: 8px; font-size: 13px; color: var(--ink-3); text-align: center; }
+  .table { overflow-x: auto; margin: 16px 0 8px; -webkit-overflow-scrolling: touch; }
+  table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+  th, td { text-align: left; vertical-align: top; padding: 12px 16px 12px 0; border-bottom: 1px solid #e5e5ea; }
+  th { font-size: 13px; font-weight: 600; color: var(--ink-2); border-bottom-color: var(--line); white-space: nowrap; }
+  td:first-child { font-weight: 600; white-space: nowrap; }
+  tr.us td { background: var(--note); }
+  .cta { margin-top: 56px; padding-top: 28px; border-top: 1px solid #e5e5ea; }
+  .cta p { margin: 0 0 4px; }
+  .pill { display: inline-flex; align-items: center; justify-content: center; margin-top: 16px; padding: 11px 24px; border-radius: 980px;
+    background: linear-gradient(180deg, #cce1f5, #a3c4e6); color: #3c608a; font-weight: 500; white-space: nowrap;
+    box-shadow: 0 .5px 1.2px rgba(18, 28, 45, .12), 0 4px 12px rgba(18, 28, 45, .08); transition: box-shadow .25s; }
+  .pill:hover { text-decoration: none; box-shadow: 0 .5px 1.2px rgba(18, 28, 45, .14), 0 6px 16px rgba(18, 28, 45, .11); }
+  .src { font-size: 13px; color: var(--ink-3); margin-top: 40px; }
+  .nb { white-space: nowrap; }
+  footer { background: var(--paper); color: var(--ink-3); font-size: 12px; padding: 20px 0 32px; }
+  footer .wrap { display: flex; gap: 12px; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 16px; }
+  footer a { color: var(--ink-2); }
+  footer nav { display: flex; gap: 12px; flex-wrap: wrap; }
+  h1, h2, h3 { text-wrap: balance; }
+  p, li, td, figcaption { text-wrap: pretty; }
+  body, body * { word-break: normal !important; line-break: strict; }
+  .nb { white-space: nowrap; }
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="メインメニュー">
+  <div class="wrap">
+    <a class="brand" href="/ja/"><img src="/assets/icon-128.png" alt="">Dropfit</a>
+  </div>
+</nav>
+<main class="wrap">
+  <p class="crumb"><a href="/ja/guide/">Dropfit ガイド</a></p>
+  <h1>MacでPDFを<span class="nb">分割する方法</span><span class="nb">（ページごとのPDFに）</span></h1>
+  <p class="meta">2026年12月 · macOS 14以降</p>
+  <div class="answer"><p>Macで数ページだけ取り出すなら、プレビューでPDFを開き、サイドバーのサムネールをデスクトップにドラッグします。そのページが新しいPDFになります。全ページを1ページずつのPDFにするなら、アプリで一度に分けるほうが速いです。どちらもファイルをアップロードしません。</p></div>
+  <p>月末にまとめてスキャンした請求書が、1つのPDFになっている。クライアントからは「ページごとに分けて送ってください」と言われる。プレビューで1ページずつ取り出して名前を付けると、12ページなら12回同じ手順です。分割サイトなら一度でできますが、契約書や公開前の案件資料を知らないサーバーに上げるのは避けたいところです。</p>
+  <h2>1. プレビュー<span class="nb">（数ページを取り出す）</span></h2>
+  <ol>
+    <li>PDFをプレビューで開き、表示 → サムネールを選びます。</li>
+    <li>取り出したいページのサムネールを、サイドバーからデスクトップにドラッグします。</li>
+    <li>そのページが新しいPDFとしてデスクトップにできます。元のPDFはそのままです。</li>
+  </ol>
+  <p>好きなページだけを選べるのが良いところです。全ページを分けるときは、ページの数だけドラッグと名前の変更を繰り返します。</p>
+  <h2>2. <span class="nb">全ページを一度に：</span><span class="nb">Dropfit for Mac</span></h2>
+  <p>Dropfit for Macは私が作っている、デスクトップに円として置かれる小さなアプリです。</p>
+  <figure>
+    <video src="/assets/guide/pdf-split-ja.mp4" poster="/assets/guide/pdf-split-ja.jpg" width="720" height="900" autoplay muted loop playsinline preload="metadata" aria-label="12ページの提案書PDFをDropfitの円のPDFの上で離すと、隣に提案書（PDF）フォルダができる様子"></video>
+    <figcaption>PDFを円のPDFの上で離すと、<span class="nb">ページごとのPDFがフォルダにまとまります。</span></figcaption>
+  </figure>
+  <ol>
+    <li>PDFを円にドラッグし、PDFの上で離します。</li>
+    <li>PDFの隣に「ファイル名 (PDF)」フォルダができ、ページ番号の名前で1ページずつのPDFが保存されます。</li>
+    <li>元のPDFはそのままです。ページは画像にせずそのまま移すので、文字や線はくっきりしたままです。</li>
+  </ol>
+  <p>PDFを複数ドラッグしたときは、PDFの上で「結合」か「分割」を選べます。PDFの分割は無料で、登録も回数の制限もありません。ファイルはMacから出ません。</p>
+<p class="meta">Macの言語が日本語なら、アプリも日本語で表示されます（バージョン1.0.1以降）。</p>
+  <h2>比較</h2>
+  <div class="table"><table>
+    <thead><tr><th>方法</th><th>料金</th><th>向いているとき</th><th>ファイル名</th><th>アップロード</th></tr></thead>
+    <tbody>
+      <tr><td>プレビュー</td><td>無料（標準アプリ）</td><td>数ページを選んで取り出す</td><td>自分で付ける</td><td>なし</td></tr>
+      <tr class="us"><td>Dropfit for Mac</td><td>無料</td><td>全ページを1ページずつに</td><td>ページ番号</td><td>なし</td></tr>
+      <tr><td>分割サイト</td><td>多くは無料（容量・回数の制限あり）</td><td>ページ範囲を指定</td><td>サイトによる</td><td>サーバーにアップロード</td></tr>
+    </tbody>
+  </table></div>
+  <p>分けたPDFがまだ大きくて送れないときは、<a href="/ja/guide/mac-pdf-size/">MacでPDFを圧縮する方法</a>を見てください。</p>
+  <h2>よくある質問</h2>
+  <h3>MacでPDFを無料で分割できますか？</h3>
+  <p>できます。プレビューは無料の標準アプリで、Dropfit for MacのPDF分割も無料です。</p>
+  <h3>特定のページだけを取り出せますか？</h3>
+  <p>プレビューで、取り出したいページのサムネールをデスクトップにドラッグします。Dropfitは全ページを1ページずつのPDFにします。</p>
+  <h3>分割すると画質は落ちますか？</h3>
+  <p>Dropfitはページを画像にせずPDFのまま分けるので、文字や線はそのままです。</p>
+  <h2>関連ガイド</h2>
+  <ul>
+    <li><a href="/ja/guide/mac-pdf-merge/">MacでPDFを結合する方法</a></li>
+    <li><a href="/ja/guide/mac-pdf-size/">MacでPDFを圧縮する方法（10MB・5MB以下に）</a></li>
+    <li><a href="/ja/guide/mac-pdf-to-jpg/">MacでPDFをJPGに変換する方法</a></li>
+  </ul>
+  <div class="cta">
+    <p><b>Dropfit for Mac</b> · PDFの分割は無料</p>
+    <p class="meta">macOS 14以降 · Apple シリコン・Intel</p>
+    <a class="pill" href="https://dropfit.kr/ja/?from=j-pdfspl">Dropfit for Macを見る</a>
+  </div>
+  <p class="src">出典：Apple プレビューユーザガイド（PDFのページを追加する/削除する/移動する）。Dropfitの動作は2026年12月4日にアプリのソースで確認。</p>
+</main>
+<footer>
+  <div class="wrap">
+    <a href="/ja/">Dropfit</a>
+    <nav><a href="/en/terms.html">利用規約</a> <a href="/en/refund.html">返金ポリシー</a> <a href="/en/privacy.html">プライバシーポリシー</a> <a href="/ja/tokusho.html">特定商取引法に基づく表記</a> <a href="/guide/" hreflang="ko" lang="ko" data-ko>한국어</a></nav>
+  </div>
+</footer>
+<script>document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('[data-ko]'))try{localStorage.setItem('dropfit-lang','ko')}catch(x){}});</script>
+</body>
+</html>
