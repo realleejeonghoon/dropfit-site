@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MacでAI・SVGをJPGに変換する方法（デザインアプリを開かずに画像に）</title>
+<meta name="description" content="確認用の画像を1枚送るためだけに、またIllustratorを開いていませんか。MacでAI・SVGファイルをJPG・PNGにする方法、クイックルック・プレビューでできることとできないこと、複数ファイルを一度に変換するアプリ。アップロードなし。">
+<meta name="theme-color" content="#fbfbfd">
+<link rel="canonical" href="https://dropfit.kr/ja/guide/mac-svg-ai-to-jpg/">
+<link rel="alternate" hreflang="ko" href="https://dropfit.kr/guide/mac-svg-ai-to-jpg/">
+<link rel="alternate" hreflang="en" href="https://dropfit.kr/en/guide/mac-svg-ai-to-jpg/">
+<link rel="alternate" hreflang="ja" href="https://dropfit.kr/ja/guide/mac-svg-ai-to-jpg/">
+<link rel="alternate" hreflang="x-default" href="https://dropfit.kr/guide/mac-svg-ai-to-jpg/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dropfit">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://dropfit.kr/ja/guide/mac-svg-ai-to-jpg/">
+<meta property="og:title" content="MacでAI・SVGをJPGに変換する方法（デザインアプリを開かずに画像に）">
+<meta property="og:description" content="MacでAI・SVGをJPG・PNGに。デザインアプリなし、まとめて変換、アップロードなし。">
+<meta property="og:image" content="https://dropfit.kr/assets/og-ja.png">
+<link rel="stylesheet" href="../../../fonts/pretendardvariable-dynamic-subset.css">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/ja/guide/mac-svg-ai-to-jpg/#article",
+      "headline": "MacでAI・SVGをJPGに変換する方法（デザインアプリを開かずに画像に）",
+      "description": "確認用の画像を1枚送るためだけに、またIllustratorを開いていませんか。MacでAI・SVGファイルをJPG・PNGにする方法、クイックルック・プレビューでできることとできないこと、複数ファイルを一度に変換するアプリ。アップロードなし。",
+      "inLanguage": "ja-JP",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": "https://dropfit.kr/ja/guide/mac-svg-ai-to-jpg/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/ja/guide/mac-svg-ai-to-jpg/#faq",
+      "inLanguage": "ja-JP",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Illustratorなしで、AIファイルをJPGにできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PDF互換ファイルとして保存したAIならできます。Illustratorではこの設定が初期設定でオンです。プレビューで開いて書き出すか、Dropfitの「JPG」の上で離します。PDF互換なしで保存したAIは、Illustratorで保存し直す必要があります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "SVGをPNGにすると、透明な背景は残りますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PNGなら残ります。JPGは透明を保存できないため、白で埋まります。背景を空けておきたいロゴはPNGを選びます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AI・SVGの変換は無料ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "プレビューはMacの標準アプリなので無料で、Dropfit for Macの形式の変換も無料です。登録も個数の制限もありません。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dropfit ガイド",
+          "item": "https://dropfit.kr/ja/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MacでAI・SVGをJPGに変換する方法（デザインアプリを開かずに画像に）",
+          "item": "https://dropfit.kr/ja/guide/mac-svg-ai-to-jpg/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  /* 랜딩(index.html)·약관과 같은 글꼴·색·여백. 읽기 전용 한 단 문서 */
+  :root {
+    --ink: #1d1d1f;
+    --ink-2: #6e6e73;
+    --ink-3: #86868b;
+    --link: #3c608a;
+    --line: #d2d2d7;
+    --paper: #fbfbfd;
+    --soft: #f5f5f7;
+    --note: #f2f6fb;
+    --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: #fff; color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.65; letter-spacing: -0.01em;
+    -webkit-font-smoothing: antialiased; word-break: normal; overflow-wrap: break-word; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { width: min(720px, 100% - 48px); margin: 0 auto; }
+  .nav { position: sticky; top: 0; z-index: 10; background: rgba(255, 255, 255, .78); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid rgba(0, 0, 0, .08); }
+  .nav .wrap { height: 48px; display: flex; align-items: center; }
+  .brand { display: flex; align-items: center; gap: 8px; color: var(--ink); font-weight: 600; font-size: 15px; }
+  .brand:hover { text-decoration: none; }
+  .brand img { width: 22px; height: 22px; filter: drop-shadow(0 0 .5px rgba(18,28,45,.22)) drop-shadow(0 1px 1.5px rgba(18,28,45,.12)); }
+  main { padding: 56px 0 96px; }
+  .crumb { font-size: 14px; color: var(--ink-2); margin: 0 0 10px; }
+  h1 { font-size: clamp(30px, 4.2vw, 40px); line-height: 1.2; font-weight: 600; letter-spacing: -0.03em; margin: 0; }
+  .meta { color: var(--ink-2); font-size: 14px; margin: 10px 0 0; }
+  .answer { background: var(--soft); border-radius: 16px; padding: 20px 22px; margin: 28px 0 8px; }
+  .answer p { margin: 0; }
+  h2 { font-size: 21px; line-height: 1.3; font-weight: 600; letter-spacing: -0.02em; margin: 52px 0 14px; }
+  p { margin: 0 0 12px; }
+  ol, ul { padding-left: 1.3em; margin: 10px 0 14px; }
+  li { margin: 6px 0; }
+  b { font-weight: 600; }
+  figure { margin: 20px 0; }
+  figure video { display: block; width: min(100%, 400px); height: auto; margin: 0 auto; border-radius: 12px; background: var(--soft); }
+  figure img { display: block; width: 100%; height: auto; border-radius: 12px; background: var(--soft); }
+  figure.portrait img { width: min(100%, 400px); margin: 0 auto; }
+  figcaption { margin-top: 8px; font-size: 13px; color: var(--ink-3); text-align: center; }
+  .table { overflow-x: auto; margin: 16px 0 8px; -webkit-overflow-scrolling: touch; }
+  table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+  th, td { text-align: left; vertical-align: top; padding: 12px 16px 12px 0; border-bottom: 1px solid #e5e5ea; }
+  th { font-size: 13px; font-weight: 600; color: var(--ink-2); border-bottom-color: var(--line); white-space: nowrap; }
+  td:first-child { font-weight: 600; white-space: nowrap; }
+  tr.us td { background: var(--note); }
+  .cta { margin-top: 56px; padding-top: 28px; border-top: 1px solid #e5e5ea; }
+  .cta p { margin: 0 0 4px; }
+  .pill { display: inline-flex; align-items: center; justify-content: center; margin-top: 16px; padding: 11px 24px; border-radius: 980px;
+    background: linear-gradient(180deg, #cce1f5, #a3c4e6); color: #3c608a; font-weight: 500; white-space: nowrap;
+    box-shadow: 0 .5px 1.2px rgba(18, 28, 45, .12), 0 4px 12px rgba(18, 28, 45, .08); transition: box-shadow .25s; }
+  .pill:hover { text-decoration: none; box-shadow: 0 .5px 1.2px rgba(18, 28, 45, .14), 0 6px 16px rgba(18, 28, 45, .11); }
+  .src { font-size: 13px; color: var(--ink-3); margin-top: 40px; }
+  .nb { white-space: nowrap; }
+  footer { background: var(--paper); color: var(--ink-3); font-size: 12px; padding: 20px 0 32px; }
+  footer .wrap { display: flex; gap: 12px; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 16px; }
+  footer a { color: var(--ink-2); }
+  footer nav { display: flex; gap: 12px; flex-wrap: wrap; }
+  h1, h2, h3 { text-wrap: balance; }
+  p, li, td, figcaption { text-wrap: pretty; }
+  body, body * { word-break: normal !important; line-break: strict; }
+  .nb { white-space: nowrap; }
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="メインメニュー">
+  <div class="wrap">
+    <a class="brand" href="/ja/"><img src="/assets/icon-128.png" alt="">Dropfit</a>
+  </div>
+</nav>
+<main class="wrap">
+  <p class="crumb"><a href="/ja/guide/">Dropfit ガイド</a></p>
+  <h1>MacでAI・SVGを<span class="nb">JPGに変換する方法</span><span class="nb">（デザインアプリを開かずに）</span></h1>
+  <p class="meta">2026年12月 · macOS 14以降</p>
+  <div class="answer"><p>PDF互換で保存したAIファイルは、Macのプレビューで開いて<b>ファイル → 書き出す</b>からJPEGやPNGで保存できます。SVGはFinderでスペースバーを押すとクイックルックで見られますが、画像として保存するメニューはありません。ロゴやバナーをまとめてJPG・PNGにするなら、ファイルを枠に置くだけのアプリが速いです。</p></div>
+  <p>デザイン案はできあがり、あとはクライアントに確認用の画像を1枚送るだけ。でも相手はAIもSVGも開けません。チャットやメールのプレビューにはアイコンしか出ず、広告管理画面やSNSのアップロード欄はJPG・PNGしか受け付けません。結局、確認用の画像のためにまたデザインアプリを開き、ファイルごとに書き出しを繰り返します。</p>
+  <p>ロゴの複数案やサイズ違いのバナーをまとめて共有するデザイナー・マーケターに、毎週のように起きることです。このガイドでは、デザインアプリを使わずにMacでそのまま画像にする方法をまとめます。</p>
+  <h2>1. デザインアプリで書き出す<span class="nb">（確実・1ファイルずつ）</span></h2>
+  <ol>
+    <li>IllustratorやFigmaなど、作ったアプリでファイルを開きます。</li>
+    <li>書き出しでJPGかPNGを選んで保存します。</li>
+  </ol>
+  <p>結果はいちばん正確ですが、アプリの起動に時間がかかり、ファイルが増えるほど同じ作業を繰り返します。アプリを持っていない同僚やマーケターは、この方法を使えません。</p>
+  <h2>2. プレビューで書き出す<span class="nb">（AI・無料・1つずつ）</span></h2>
+  <ol>
+    <li>AIファイルをControlキーを押しながらクリックし、このアプリケーションで開く → プレビューを選びます。</li>
+    <li>ファイル → 書き出すで、フォーマットをJPEGかPNGにします。</li>
+    <li>新しい名前で保存します。</li>
+  </ol>
+  <p>Illustratorは保存時に「PDF互換ファイルを作成」が初期設定でオンなので、多くのAIファイルはプレビューで開けます。この設定をオフにして保存したファイルは開けません。SVGはプレビューではなく、Finderのクイックルック（スペースバー）で見るだけになります。</p>
+  <h2>3. <span class="nb">枠に置くだけ：</span><span class="nb">Dropfit for Mac</span></h2>
+  <p>Dropfit for Macは私が作っている、デスクトップに円として置かれる小さなアプリです。</p>
+  <figure>
+    <video src="/assets/guide/svg-ai-ja.mp4" poster="/assets/guide/svg-ai-ja.jpg" width="720" height="900" autoplay muted loop playsinline preload="metadata" aria-label="デザイン案の共有欄でSVGファイルがプレビューできないファイルとして止まり、Dropfitの円の「JPG」の上で離して作った画像は同じ欄から送れる様子"></video>
+    <figcaption>ロゴやバナーのSVGを「JPG」の上で離すと隣に画像ができ、<span class="nb">止まっていた欄からそのまま送れます。</span></figcaption>
+  </figure>
+  <ol>
+    <li>AI・SVGファイル、またはそれが入ったフォルダを円にドラッグします。</li>
+    <li>「JPG」か「PNG」の上で離します。</li>
+    <li>元のファイルの隣に画像が保存されます。元のファイルはそのままです。</li>
+  </ol>
+  <ul>
+    <li>SVGは長い辺2048pxで描いて変換します。もっと大きく作ったSVGはそのサイズ（最大8192px）で変換します。</li>
+    <li>PNGなら透明な背景が残り、JPGは白で埋まります。</li>
+    <li>AIはPDFと同じように扱います。アートボードが複数ページで保存されたファイルは、「ファイル名 (JPG)」フォルダにページ順で保存されます。</li>
+    <li>PDF互換なしで保存したAIや、Macが描けないSVGは、変換できないことをすぐにお知らせします。</li>
+  </ul>
+  <p>形式の変換は無料で、登録も個数の制限もありません。公開前のデザイン案がMacの外に出ることはありません。</p>
+<p class="meta">Macの言語が日本語なら、アプリも日本語で表示されます（バージョン1.0.1以降）。</p>
+  <h2>比較</h2>
+  <div class="table"><table>
+    <thead><tr><th>方法</th><th>料金</th><th>AI</th><th>SVG</th><th>複数ファイル</th><th>アップロード</th></tr></thead>
+    <tbody>
+      <tr><td>デザインアプリ</td><td>アプリによる</td><td>できる</td><td>できる</td><td>1つずつ</td><td>なし</td></tr>
+      <tr><td>プレビュー</td><td>無料（標準アプリ）</td><td>PDF互換ならできる</td><td>見るだけ（クイックルック）</td><td>1つずつ</td><td>なし</td></tr>
+      <tr class="us"><td>Dropfit for Mac</td><td>無料</td><td>PDF互換ならできる</td><td>できる</td><td>複数・フォルダごと</td><td>なし</td></tr>
+      <tr><td>変換サイト</td><td>多くは無料（制限あり）</td><td>サイトによる</td><td>多くはできる</td><td>サイトによる</td><td>サーバーにアップロード</td></tr>
+    </tbody>
+  </table></div>
+  <p>変換した画像がアップロードの容量を超えるときは、<a href="/ja/guide/mac-photo-size/">Macで写真の容量を小さくする方法</a>を見てください。</p>
+  <h2>よくある質問</h2>
+  <h3>Illustratorなしで、AIファイルをJPGにできますか？</h3>
+  <p>PDF互換ファイルとして保存したAIならできます。Illustratorではこの設定が初期設定でオンです。プレビューで開いて書き出すか、Dropfitの「JPG」の上で離します。PDF互換なしで保存したAIは、Illustratorで保存し直す必要があります。</p>
+  <h3>SVGをPNGにすると、透明な背景は残りますか？</h3>
+  <p>PNGなら残ります。JPGは透明を保存できないため、白で埋まります。背景を空けておきたいロゴはPNGを選びます。</p>
+  <h3>AI・SVGの変換は無料ですか？</h3>
+  <p>プレビューはMacの標準アプリなので無料で、Dropfit for Macの形式の変換も無料です。登録も個数の制限もありません。</p>
+  <h2>関連ガイド</h2>
+  <ul>
+    <li><a href="/ja/guide/mac-pdf-to-jpg/">MacでPDFをJPGに変換する方法</a></li>
+    <li><a href="/ja/guide/mac-webp-to-jpg/">MacでWebPをJPGに変換する方法</a></li>
+    <li><a href="/ja/guide/mac-heic-to-jpg/">MacでHEICをJPGに変換する方法</a></li>
+  </ul>
+  <div class="cta">
+    <p><b>Dropfit for Mac</b> · 形式の変換は無料</p>
+    <p class="meta">macOS 14以降 · Apple シリコン・Intel</p>
+    <a class="pill" href="https://dropfit.kr/ja/?from=j-svg2jpg">Dropfit for Macを見る</a>
+  </div>
+  <p class="src">出典：Apple プレビューユーザガイド（書き出す）、Apple Macユーザガイド（クイックルック）、Adobe Illustratorユーザーガイド（PDF互換ファイルを作成）。Dropfitの動作は2026年12月7日にアプリのソース（2.0）で確認。</p>
+</main>
+<footer>
+  <div class="wrap">
+    <a href="/ja/">Dropfit</a>
+    <nav><a href="/en/terms.html">利用規約</a> <a href="/en/refund.html">返金ポリシー</a> <a href="/en/privacy.html">プライバシーポリシー</a> <a href="/ja/tokusho.html">特定商取引法に基づく表記</a> <a href="/guide/mac-svg-ai-to-jpg/" hreflang="ko" lang="ko" data-ko>한국어</a></nav>
+  </div>
+</footer>
+<script>document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('[data-ko]'))try{localStorage.setItem('dropfit-lang','ko')}catch(x){}});</script>
+</body>
+</html>

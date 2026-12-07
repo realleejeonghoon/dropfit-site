@@ -28,6 +28,7 @@
 - [클라이언트 파일, 변환 사이트에 올려도 될까](https://dropfit.kr/guide/mac-convert-without-upload/): 업로드 없이 맥 안에서 형식 변환·크기 줄이기·PDF 묶기
 - [메일 첨부 25MB 넘을 때: 시안 PDF를 첨부로 보내는 법](https://dropfit.kr/guide/email-attachment-too-large/): Gmail 첨부 합계 25MB, 맥에서 PDF·이미지 줄이기
 - [맥 WebP JPG 변환](https://dropfit.kr/guide/mac-webp-to-jpg/): 웹에서 받은 WebP 이미지를 미리보기·Finder·드롭핏으로 JPG로, 폴더째
+- [AI·SVG 파일 JPG 변환](https://dropfit.kr/guide/mac-svg-ai-to-jpg/): 일러스트레이터 AI·SVG 로고와 배너를 디자인 앱 없이 JPG·PNG로, 여러 개·폴더째, 업로드 없음
 - [PDF 용량 줄이기](https://dropfit.kr/guide/mac-pdf-size/): 10MB·5MB 제출 기준에 맞추는 법, 글자 PDF·스캔본 실제 결과
 - [맥북 이미지 변환](https://dropfit.kr/guide/mac-image-convert/): HEIC·PNG를 JPG로, 여러 장과 폴더째
 - [사진 PDF 변환](https://dropfit.kr/guide/mac-jpg-to-pdf/): 사진 여러 장을 PDF 한 파일로
@@ -63,6 +64,7 @@
 - [Uploading client files to an online converter?](https://dropfit.kr/en/guide/mac-convert-without-upload/): convert, resize, and combine into a PDF on your Mac without uploading
 - [Email attachment over 25 MB?](https://dropfit.kr/en/guide/email-attachment-too-large/): Gmail’s 25 MB total, shrink PDFs and images on your Mac
 - [Convert WebP to JPG on Mac](https://dropfit.kr/en/guide/mac-webp-to-jpg/): WebP images saved from the web to JPG with Preview, Finder or Dropfit, whole folders at once
+- [Convert AI and SVG files to JPG on Mac](https://dropfit.kr/en/guide/mac-svg-ai-to-jpg/): Illustrator AI and SVG logos and banners to JPG or PNG without the design app, many files at once, no upload
 - [How to reduce PDF file size on Mac](https://dropfit.kr/en/guide/mac-pdf-size/): hit 10 MB or 5 MB, real results
 - [How to convert images on Mac](https://dropfit.kr/en/guide/mac-image-convert/): HEIC and PNG to JPG in bulk
 - [How to convert photos to PDF on Mac](https://dropfit.kr/en/guide/mac-jpg-to-pdf/)
@@ -96,3 +98,4 @@
 - [MacでPDFをJPGに変換](https://dropfit.kr/ja/guide/mac-pdf-to-jpg/): PDFの全ページをまとめてJPGに、プレビューとDropfit、アップロードなし
 - [Macで写真をPDFにする](https://dropfit.kr/ja/guide/mac-jpg-to-pdf/): 複数の写真を1つのPDFに、Finder・プレビュー・Dropfit、HEICもそのまま、アップロードなし
 - [MacでPDFを分割する](https://dropfit.kr/ja/guide/mac-pdf-split/): 1つのPDFをページごとのPDFに、プレビューで数ページ取り出す方法とDropfitで全ページを一度に、アップロードなし
+- [MacでAI・SVGをJPGに変換する](https://dropfit.kr/ja/guide/mac-svg-ai-to-jpg/): IllustratorのAI・SVGのロゴやバナーをデザインアプリなしでJPG・PNGに、まとめて、アップロードなし

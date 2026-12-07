@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How to convert AI and SVG files to JPG on Mac (without opening your design app)</title>
+<meta name="description" content="Need one image for a client to check, and Illustrator has to open again? Convert AI and SVG files to JPG or PNG on your Mac: what Quick Look and Preview can and can’t do, and an app that converts many files at once. No upload.">
+<meta name="theme-color" content="#fbfbfd">
+<link rel="canonical" href="https://dropfit.kr/en/guide/mac-svg-ai-to-jpg/">
+<link rel="alternate" hreflang="ko" href="https://dropfit.kr/guide/mac-svg-ai-to-jpg/">
+<link rel="alternate" hreflang="en" href="https://dropfit.kr/en/guide/mac-svg-ai-to-jpg/">
+<link rel="alternate" hreflang="ja" href="https://dropfit.kr/ja/guide/mac-svg-ai-to-jpg/">
+<link rel="alternate" hreflang="x-default" href="https://dropfit.kr/guide/mac-svg-ai-to-jpg/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dropfit">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://dropfit.kr/en/guide/mac-svg-ai-to-jpg/">
+<meta property="og:title" content="How to convert AI and SVG files to JPG on Mac (without opening your design app)">
+<meta property="og:description" content="AI and SVG to JPG or PNG on Mac. No design app, many files at once, no upload.">
+<link rel="stylesheet" href="../../../fonts/pretendardvariable-dynamic-subset.css">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/en/guide/mac-svg-ai-to-jpg/#article",
+      "headline": "How to convert AI and SVG files to JPG on Mac (without opening your design app)",
+      "description": "Need one image for a client to check, and Illustrator has to open again? Convert AI and SVG files to JPG or PNG on your Mac: what Quick Look and Preview can and can’t do, and an app that converts many files at once. No upload.",
+      "inLanguage": "en-US",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": "https://dropfit.kr/en/guide/mac-svg-ai-to-jpg/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/en/guide/mac-svg-ai-to-jpg/#faq",
+      "inLanguage": "en-US",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I convert an AI file to JPG without Illustrator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if it was saved as a PDF-compatible file, which is Illustrator’s default. Open it in Preview and export, or drop it on Dropfit’s JPG slot. An AI file saved without PDF compatibility has to be saved again in Illustrator."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does SVG to PNG keep the transparent background?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PNG keeps it. JPG can’t store transparency, so transparent areas become white. Choose PNG for logos that need an empty background."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is converting AI and SVG free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Preview is a built-in Mac app, so it’s free, and Dropfit’s format conversion is free too. No sign-up and no file limit."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dropfit Guides",
+          "item": "https://dropfit.kr/en/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to convert AI and SVG files to JPG on Mac (without opening your design app)",
+          "item": "https://dropfit.kr/en/guide/mac-svg-ai-to-jpg/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  /* 랜딩(index.html)·약관과 같은 글꼴·색·여백. 읽기 전용 한 단 문서 */
+  :root {
+    --ink: #1d1d1f;
+    --ink-2: #6e6e73;
+    --ink-3: #86868b;
+    --link: #3c608a;
+    --line: #d2d2d7;
+    --paper: #fbfbfd;
+    --soft: #f5f5f7;
+    --note: #f2f6fb;
+    --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: #fff; color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.65; letter-spacing: -0.01em;
+    -webkit-font-smoothing: antialiased; word-break: keep-all; overflow-wrap: break-word; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { width: min(720px, 100% - 48px); margin: 0 auto; }
+  .nav { position: sticky; top: 0; z-index: 10; background: rgba(255, 255, 255, .78); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid rgba(0, 0, 0, .08); }
+  .nav .wrap { height: 48px; display: flex; align-items: center; }
+  .brand { display: flex; align-items: center; gap: 8px; color: var(--ink); font-weight: 600; font-size: 15px; }
+  .brand:hover { text-decoration: none; }
+  .brand img { width: 22px; height: 22px; filter: drop-shadow(0 0 .5px rgba(18,28,45,.22)) drop-shadow(0 1px 1.5px rgba(18,28,45,.12)); }
+  main { padding: 56px 0 96px; }
+  .crumb { font-size: 14px; color: var(--ink-2); margin: 0 0 10px; }
+  h1 { font-size: clamp(30px, 4.2vw, 40px); line-height: 1.2; font-weight: 600; letter-spacing: -0.03em; margin: 0; }
+  .meta { color: var(--ink-2); font-size: 14px; margin: 10px 0 0; }
+  .answer { background: var(--soft); border-radius: 16px; padding: 20px 22px; margin: 28px 0 8px; }
+  .answer p { margin: 0; }
+  h2 { font-size: 21px; line-height: 1.3; font-weight: 600; letter-spacing: -0.02em; margin: 52px 0 14px; }
+  p { margin: 0 0 12px; }
+  ol, ul { padding-left: 1.3em; margin: 10px 0 14px; }
+  li { margin: 6px 0; }
+  b { font-weight: 600; }
+  figure { margin: 20px 0; }
+  figure img { display: block; width: 100%; height: auto; border-radius: 12px; background: var(--soft); }
+  figure.portrait img { width: min(100%, 400px); margin: 0 auto; }
+  figure video { display: block; width: min(100%, 400px); height: auto; margin: 0 auto; border-radius: 12px; background: var(--soft); }
+  figcaption { margin-top: 8px; font-size: 13px; color: var(--ink-3); text-align: center; }
+  .table { overflow-x: auto; margin: 16px 0 8px; -webkit-overflow-scrolling: touch; }
+  table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+  th, td { text-align: left; vertical-align: top; padding: 12px 16px 12px 0; border-bottom: 1px solid #e5e5ea; }
+  th { font-size: 13px; font-weight: 600; color: var(--ink-2); border-bottom-color: var(--line); white-space: nowrap; }
+  td:first-child { font-weight: 600; white-space: nowrap; }
+  tr.us td { background: var(--note); }
+  .cta { margin-top: 56px; padding-top: 28px; border-top: 1px solid #e5e5ea; }
+  .cta p { margin: 0 0 4px; }
+  .pill { display: inline-flex; align-items: center; justify-content: center; margin-top: 16px; padding: 11px 24px; border-radius: 980px;
+    background: linear-gradient(180deg, #cce1f5, #a3c4e6); color: #3c608a; font-weight: 500; white-space: nowrap;
+    box-shadow: 0 .5px 1.2px rgba(18, 28, 45, .12), 0 4px 12px rgba(18, 28, 45, .08); transition: box-shadow .25s; }
+  .pill:hover { text-decoration: none; box-shadow: 0 .5px 1.2px rgba(18, 28, 45, .14), 0 6px 16px rgba(18, 28, 45, .11); }
+  .src { font-size: 13px; color: var(--ink-3); margin-top: 40px; }
+  .nb { white-space: nowrap; }
+  footer { background: var(--paper); color: var(--ink-3); font-size: 12px; padding: 20px 0 32px; }
+  footer .wrap { display: flex; gap: 12px; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 16px; }
+  footer a { color: var(--ink-2); }
+  footer nav { display: flex; gap: 12px; flex-wrap: wrap; }
+  h1, h2, h3 { text-wrap: balance; }
+  p, li, td, figcaption { text-wrap: pretty; }
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Main menu">
+  <div class="wrap">
+    <a class="brand" href="/en/"><img src="/assets/icon-128.png" alt="">Dropfit</a>
+  </div>
+</nav>
+<main class="wrap">
+  <p class="crumb"><a href="/en/guide/">Dropfit Guides</a></p>
+  <h1>How to convert AI and SVG files to JPG on Mac <span class="nb">(without opening</span> <span class="nb">your design app)</span></h1>
+  <p class="meta">December&nbsp;2026 · macOS 14 or later</p>
+
+  <div class="answer"><p>An AI file saved with PDF compatibility opens in Preview on your Mac, and <b>File → Export</b> saves it as JPEG or PNG. An SVG shows up in Quick Look when you press the Space bar in Finder, but there’s no option to save it as an image. To turn several logos or banners into JPG or PNG at once, an app you just drop the files on is faster.</p></div>
+
+  <p>The draft is done, and the client only needs one image to look at. But they can’t open AI or SVG. Chat apps and email previews show a file icon, and ad managers and social upload forms only take JPG or PNG. So you open the design app again, just to export a preview, one file at a time.</p>
+  <p>Designers and marketers who share logo versions and banner sizes with clients run into this every week. This guide covers the ways to turn them into images right on your Mac, without the design app.</p>
+
+  <h2>1. Export from your design app <span class="nb">(most reliable, one file at a time)</span></h2>
+  <ol>
+    <li>Open the file in the app it came from, such as Illustrator or Figma.</li>
+    <li>Choose Export, pick JPG or PNG, and save.</li>
+  </ol>
+  <p>The result is exact, but the app takes time to open and every file means another export. Colleagues and marketers without the app can’t use this at all.</p>
+
+  <h2>2. Export from Preview <span class="nb">(AI, free, one at a time)</span></h2>
+  <ol>
+    <li>Control-click the AI file and choose Open With → Preview.</li>
+    <li>Choose File → Export and set Format to JPEG or PNG.</li>
+    <li>Save it under a new name.</li>
+  </ol>
+  <p>Illustrator saves with “Create PDF Compatible File” turned on by default, so most AI files open in Preview. Files saved with that option off won’t open. For SVG, Finder’s Quick Look (Space bar) lets you look, but not save.</p>
+
+  <h2>3. One drop: Dropfit</h2>
+  <p>Dropfit is a Mac app I make. Drag files onto a small circle on your desktop, and the formats appear around it.</p>
+  <figure>
+    <video src="/assets/guide/svg-ai-en.mp4" poster="/assets/guide/svg-ai-en.jpg" width="720" height="900" autoplay muted loop playsinline preload="metadata" aria-label="A share form says it can’t preview the SVG files; dropping them on Dropfit’s JPG slot makes images that send from the same form"></video>
+    <figcaption>Drop logo and banner SVGs on the JPG slot, and images appear next to them, <span class="nb">ready for the form that rejected them.</span></figcaption>
+  </figure>
+  <ol>
+    <li>Drag AI or SVG files, or the folder they’re in, onto the circle.</li>
+    <li>Release them over the JPG or PNG slot.</li>
+    <li>The images are saved next to the originals, which stay as they are.</li>
+  </ol>
+  <ul>
+    <li>SVGs are drawn at 2048px on the long side. SVGs made larger keep their size (up to 8192px).</li>
+    <li>PNG keeps the transparent background. JPG fills it with white.</li>
+    <li>AI files are handled like PDFs. If the artboards were saved as several pages, the images go into a “File name (JPG)” folder in page order.</li>
+    <li>An AI saved without PDF compatibility, or an SVG your Mac can’t draw, gets a clear message instead of a broken file.</li>
+  </ul>
+  <p>Format conversion is free, with no sign-up and no file limit. Unreleased drafts never leave your Mac.</p>
+
+  <h2>Comparison</h2>
+  <div class="table"><table>
+    <thead><tr><th>Method</th><th>Price</th><th>AI</th><th>SVG</th><th>Many files</th><th>Upload</th></tr></thead>
+    <tbody>
+      <tr><td>Design app export</td><td>Depends on app</td><td>Yes</td><td>Yes</td><td>One by one</td><td>None</td></tr>
+      <tr><td>Preview</td><td>Free (built in)</td><td>If PDF compatible</td><td>View only (Quick Look)</td><td>One by one</td><td>None</td></tr>
+      <tr class="us"><td>Dropfit</td><td>Free</td><td>If PDF compatible</td><td>Yes</td><td>Many, whole folders</td><td>None</td></tr>
+      <tr><td>Online converters</td><td>Mostly free (with limits)</td><td>Varies</td><td>Mostly yes</td><td>Varies</td><td>Uploaded to a server</td></tr>
+    </tbody>
+  </table></div>
+  <p>If the image is too big for the upload form, see <a href="/en/guide/upload-size-limit/">when an upload is over the size limit</a>. If the email is too large, see <a href="/en/guide/email-attachment-too-large/">when an attachment is over 25MB</a>.</p>
+
+  <h2>Frequently asked questions</h2>
+  <h3>Can I convert an AI file to JPG without Illustrator?</h3>
+  <p>Yes, if it was saved as a PDF-compatible file, which is Illustrator’s default. Open it in Preview and export, or drop it on Dropfit’s JPG slot. An AI file saved without PDF compatibility has to be saved again in Illustrator.</p>
+  <h3>Does SVG to PNG keep the transparent background?</h3>
+  <p>PNG keeps it. JPG can’t store transparency, so transparent areas become white. Choose PNG for logos that need an empty background.</p>
+  <h3>Is converting AI and SVG free?</h3>
+  <p>Preview is a built-in Mac app, so it’s free, and Dropfit’s format conversion is free too. No sign-up and no file limit.</p>
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/en/guide/mac-png-to-jpg/">How to convert PNG to JPG on Mac</a></li>
+    <li><a href="/en/guide/mac-pdf-to-jpg/">How to convert PDF to JPG on Mac</a></li>
+    <li><a href="/en/guide/mac-convert-without-upload/">Convert client files on your Mac, without uploading</a></li>
+  </ul>
+  <div class="cta">
+    <p><b>Dropfit for Mac</b> · Format conversion is free</p>
+    <p class="meta">macOS 14 or later · Apple silicon and Intel</p>
+    <a class="pill" href="https://dropfit.kr/en/?from=e-svg2jpg">See Dropfit for Mac</a>
+  </div>
+  <p class="src">Sources: Apple Preview User Guide (export), Apple Mac User Guide (Quick Look), Adobe Illustrator User Guide (Create PDF Compatible File). Dropfit behavior checked against the 2.0 app source on December&nbsp;7, 2026.</p>
+</main>
+<footer>
+  <div class="wrap">
+    <a href="/en/">Dropfit</a>
+    <nav><a href="/en/terms.html">Terms</a> <a href="/en/refund.html">Refund Policy</a> <a href="/en/privacy.html">Privacy Policy</a> <a href="/guide/mac-svg-ai-to-jpg/" hreflang="ko" data-ko>Korean</a> <a href="/ja/guide/mac-svg-ai-to-jpg/" hreflang="ja" lang="ja" data-ja>日本語</a></nav>
+  </div>
+</footer>
+<script>document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('[data-ko]'))try{localStorage.setItem('dropfit-lang','ko')}catch(x){}});</script>
+</body>
+</html>
