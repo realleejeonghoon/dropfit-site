@@ -1499,7 +1499,7 @@
       SRC = FROM || saved || siteTag(document.referrer);
       if (SRC && SRC !== saved) sessionStorage.setItem(KEY, SRC);
     } catch (e) { SRC = FROM || siteTag(document.referrer); }
-    var VERSION = '1.0 ' + (SRC || 'dropfit-kr');
+    var VERSION = 'ko ' + (SRC || 'dropfit-kr');   // 앱 버전이 아니라 페이지 언어 표시(en·ja와 같은 규칙). 12/10 '1.0' 오해로 바꿈
     var RG = (function () { try { var z = Intl.DateTimeFormat().resolvedOptions().timeZone || '', m = { 'Asia/Seoul': 'KR', 'Asia/Tokyo': 'JP', 'Asia/Taipei': 'TW', 'Asia/Hong_Kong': 'HK', 'Asia/Macau': 'HK', 'Asia/Singapore': 'SG', 'Asia/Kuala_Lumpur': 'MY', 'Asia/Bangkok': 'TH', 'Asia/Ho_Chi_Minh': 'VN', 'Asia/Saigon': 'VN', 'Asia/Jakarta': 'ID', 'Asia/Manila': 'PH', 'Asia/Shanghai': 'CN' }; return m[z] || (/^America\//.test(z) ? 'AM' : /^Europe\//.test(z) ? 'EU' : /^Australia\//.test(z) ? 'AU' : 'OT'); } catch (e) { return ''; } })();   // 방문 지역: 브라우저 시간대만으로 나라 묶음(11/24 정훈 결정), 시간대 원문은 보내지 않음
     // 방문 수: 이 탭에서 처음 열 때 한 번만 채널을 보낸다. 시각·채널 말고는 보내지 않는다(개인정보 없음, F-013, 처리방침 4번 표)
     try {
