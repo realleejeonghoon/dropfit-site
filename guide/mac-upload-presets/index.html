@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+  // 외국인 방문자는 영어판으로(11/18 정훈, 11/19 시간대 조건 뺌: Mac 언어만 따름). 브라우저 언어에 한국어가 없고, 'Korean'을 직접 고른 적이 없을 때만. 검색 로봇은 옮기지 않는다
+  (function () { try { if (localStorage.getItem('dropfit-lang') === 'ko') return; } catch (e) {}
+    var n = navigator, L = ((n.languages && n.languages.length ? n.languages : [n.language || '']).join(',')).toLowerCase();
+    if (!L || /(^|,)ko/.test(L) || /bot|crawl|spider|slurp|preview|lighthouse|yeti|naver|daum|kakao|facebookexternalhit|headless|google|bing|instagram|fban|fbav|fb_iab|barcelona|\bline\b/i.test(n.userAgent) || n.webdriver) return;
+    location.replace('/en/guide/mac-upload-presets/' + location.search + location.hash); })();
+</script>
+<title>올리는 곳마다 용량이 다를 때: 맥에서 포맷·용량을 칸에 정해 두기</title>
+<meta name="description" content="메일은 25MB, 쇼핑몰은 5MB, 프로필은 1MB. 같은 시안을 보낼 곳마다 포맷과 용량을 다시 고르는 디자이너·마케터를 위한 정리. 미리보기·단축어로 되는 것과 안 되는 것, 받는 곳별 칸을 한 번 정해 두고 놓기만 하는 법. 업로드 없음.">
+<meta name="theme-color" content="#fbfbfd">
+<link rel="canonical" href="https://dropfit.kr/guide/mac-upload-presets/">
+<link rel="alternate" hreflang="ko" href="https://dropfit.kr/guide/mac-upload-presets/">
+<link rel="alternate" hreflang="en" href="https://dropfit.kr/en/guide/mac-upload-presets/">
+<link rel="alternate" hreflang="x-default" href="https://dropfit.kr/guide/mac-upload-presets/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dropfit">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://dropfit.kr/guide/mac-upload-presets/">
+<meta property="og:title" content="올리는 곳마다 용량이 다를 때: 맥에서 포맷·용량을 칸에 정해 두기">
+<meta property="og:description" content="받는 곳마다 다른 포맷·용량을 맥에서 칸으로 한 번 정해 두고, 놓기만. 업로드 없음.">
+<link rel="stylesheet" href="../../fonts/pretendardvariable-dynamic-subset.css">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dropfit.kr/guide/mac-upload-presets/#article",
+      "headline": "올리는 곳마다 용량이 다를 때: 맥에서 포맷·용량을 칸에 정해 두기",
+      "description": "메일은 25MB, 쇼핑몰은 5MB, 프로필은 1MB. 같은 시안을 보낼 곳마다 포맷과 용량을 다시 고르는 디자이너·마케터를 위한 정리. 미리보기·단축어로 되는 것과 안 되는 것, 받는 곳별 칸을 한 번 정해 두고 놓기만 하는 법. 업로드 없음.",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "mainEntityOfPage": "https://dropfit.kr/guide/mac-upload-presets/",
+      "author": {
+        "@id": "https://dropfit.kr/#founder"
+      },
+      "publisher": {
+        "@id": "https://dropfit.kr/#org"
+      },
+      "about": {
+        "@id": "https://dropfit.kr/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dropfit.kr/guide/mac-upload-presets/#faq",
+      "inLanguage": "ko-KR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "맥에서 내보내기 설정을 저장해 두고 다시 쓸 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "미리보기는 내보낼 때마다 포맷과 품질을 다시 고릅니다. 단축어 앱으로 포맷과 가로 크기를 정한 단축어를 만들어 둘 수는 있지만, 용량(MB)을 목표로 맞추는 동작은 없습니다. 드롭핏은 칸마다 이름·포맷·용량·저장 위치를 정해 두고 놓기만 하면 됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "받는 곳별 칸은 몇 개까지 만들 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "드롭핏 동그라미의 칸은 6개이고, 칸마다 다른 이름·포맷·용량·저장 위치를 정할 수 있습니다. 같은 JPG라도 5MB 칸과 1MB 칸을 따로 둘 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "무료로 쓸 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "포맷 바꾸기는 무료입니다. 칸에 이름·용량·저장 위치를 정해 두는 프리셋은 Pro 기능이고, 처음 7일은 카드 등록 없이 무료로 쓸 수 있습니다. 한 번 구입하면 구독이 없습니다."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dropfit",
+          "item": "https://dropfit.kr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "드롭핏 가이드",
+          "item": "https://dropfit.kr/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "올리는 곳마다 용량이 다를 때: 맥에서 포맷·용량을 칸에 정해 두기",
+          "item": "https://dropfit.kr/guide/mac-upload-presets/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  /* 랜딩(index.html)·약관과 같은 글꼴·색·여백. 읽기 전용 한 단 문서 */
+  :root {
+    --ink: #1d1d1f;
+    --ink-2: #6e6e73;
+    --ink-3: #86868b;
+    --link: #3c608a;
+    --line: #d2d2d7;
+    --paper: #fbfbfd;
+    --soft: #f5f5f7;
+    --note: #f2f6fb;
+    --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: #fff; color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.65; letter-spacing: -0.01em;
+    -webkit-font-smoothing: antialiased; word-break: keep-all; overflow-wrap: break-word; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { width: min(720px, 100% - 48px); margin: 0 auto; }
+  .nav { position: sticky; top: 0; z-index: 10; background: rgba(255, 255, 255, .78); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid rgba(0, 0, 0, .08); }
+  .nav .wrap { height: 48px; display: flex; align-items: center; }
+  .brand { display: flex; align-items: center; gap: 8px; color: var(--ink); font-weight: 600; font-size: 15px; }
+  .brand:hover { text-decoration: none; }
+  .brand img { width: 22px; height: 22px; filter: drop-shadow(0 0 .5px rgba(18,28,45,.22)) drop-shadow(0 1px 1.5px rgba(18,28,45,.12)); }
+  main { padding: 56px 0 96px; }
+  .crumb { font-size: 14px; color: var(--ink-2); margin: 0 0 10px; }
+  h1 { font-size: clamp(30px, 4.2vw, 40px); line-height: 1.2; font-weight: 600; letter-spacing: -0.03em; margin: 0; }
+  .meta { color: var(--ink-2); font-size: 14px; margin: 10px 0 0; }
+  .answer { background: var(--soft); border-radius: 16px; padding: 20px 22px; margin: 28px 0 8px; }
+  .answer p { margin: 0; }
+  h2 { font-size: 21px; line-height: 1.3; font-weight: 600; letter-spacing: -0.02em; margin: 52px 0 14px; }
+  p { margin: 0 0 12px; }
+  ol, ul { padding-left: 1.3em; margin: 10px 0 14px; }
+  li { margin: 6px 0; }
+  b { font-weight: 600; }
+  figure { margin: 20px 0; }
+  figure img { display: block; width: 100%; height: auto; border-radius: 12px; background: var(--soft); }
+  figure.portrait img { width: min(100%, 400px); margin: 0 auto; }
+  figure video { display: block; width: min(100%, 400px); height: auto; margin: 0 auto; border-radius: 12px; background: var(--soft); }
+  figcaption { margin-top: 8px; font-size: 13px; color: var(--ink-3); text-align: center; }
+  .table { overflow-x: auto; margin: 16px 0 8px; -webkit-overflow-scrolling: touch; }
+  table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+  th, td { text-align: left; vertical-align: top; padding: 12px 16px 12px 0; border-bottom: 1px solid #e5e5ea; }
+  th { font-size: 13px; font-weight: 600; color: var(--ink-2); border-bottom-color: var(--line); white-space: nowrap; }
+  td:first-child { font-weight: 600; white-space: nowrap; }
+  tr.us td { background: var(--note); }
+  .cta { margin-top: 56px; padding-top: 28px; border-top: 1px solid #e5e5ea; }
+  .cta p { margin: 0 0 4px; }
+  .pill { display: inline-flex; align-items: center; justify-content: center; margin-top: 16px; padding: 11px 24px; border-radius: 980px;
+    background: linear-gradient(180deg, #cce1f5, #a3c4e6); color: #3c608a; font-weight: 500; white-space: nowrap;
+    box-shadow: 0 .5px 1.2px rgba(18, 28, 45, .12), 0 4px 12px rgba(18, 28, 45, .08); transition: box-shadow .25s; }
+  .pill:hover { text-decoration: none; box-shadow: 0 .5px 1.2px rgba(18, 28, 45, .14), 0 6px 16px rgba(18, 28, 45, .11); }
+  .src { font-size: 13px; color: var(--ink-3); margin-top: 40px; }
+  .nb { white-space: nowrap; }
+  footer { background: var(--paper); color: var(--ink-3); font-size: 12px; padding: 20px 0 32px; }
+  footer .wrap { display: flex; gap: 12px; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 16px; }
+  footer a { color: var(--ink-2); }
+  footer nav { display: flex; gap: 12px; flex-wrap: wrap; }
+  h1, h2, h3 { text-wrap: balance; }
+  p, li, td, figcaption { text-wrap: pretty; }
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="주요 메뉴">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon-128.png" alt="">Dropfit</a>
+  </div>
+</nav>
+<main class="wrap">
+  <p class="crumb"><a href="/guide/">드롭핏 가이드</a></p>
+  <h1>올리는 곳마다 용량이 다를 때: <span class="nb">맥에서 포맷·용량을</span> <span class="nb">칸에 정해 두기</span></h1>
+  <p class="meta">2026년 12월 · macOS 14 이상</p>
+
+  <div class="answer"><p>맥 미리보기는 내보낼 때마다 포맷과 품질을 다시 고르고, 단축어 앱은 포맷과 가로 크기까지만 정해 둘 수 있습니다. 받는 곳마다 다른 포맷·용량(예: 메일 25MB, 쇼핑몰 5MB, 프로필 1MB)을 반복해서 맞춘다면, 받는 곳별로 칸을 한 번 정해 두고 파일을 놓기만 하는 앱이 단계를 가장 많이 줄입니다.</p></div>
+
+  <p>배너 시안 하나를 오늘 세 군데에 보냅니다. 클라이언트에게는 메일로, 쇼핑몰 상세에는 5MB 이하 JPG로, 프로필 사진 칸에는 1MB 이하로. 내보내기 창을 열 때마다 포맷을 고르고, 품질 막대를 옮기고, 저장한 뒤 ⌘I로 용량을 확인합니다. 넘으면 처음부터 다시 합니다.</p>
+  <p>어제 정한 숫자를 오늘 또 기억해 내야 하고, 받는 곳이 바뀌면 숫자도 바뀝니다. 납품처와 광고·SNS 채널이 여러 개인 맥 디자이너와 마케터에게, 만드는 시간보다 규격을 맞추는 시간이 더 길어지는 이유입니다. 이 글은 이 반복을 줄이는 방법을 단계가 적은 순서로 정리합니다.</p>
+
+  <h2>1. 미리보기에서 그때그때 <span class="nb">(무료, 한 장씩)</span></h2>
+  <ol>
+    <li>파일을 미리보기로 열고 <b>파일 → 내보내기</b>를 누릅니다.</li>
+    <li>포맷을 고르고, JPEG면 품질 막대를 옮깁니다. 창 아래에 예상 파일 크기가 나옵니다.</li>
+    <li>받는 곳의 제한보다 10% 작아지면 저장합니다.</li>
+  </ol>
+  <p>한 번이면 충분히 빠릅니다. 하지만 설정이 남지 않아 다음에도 같은 숫자를 다시 맞추고, 파일이 여러 장이면 장마다 반복합니다.</p>
+
+  <h2>2. 단축어로 반복 줄이기 <span class="nb">(무료, 용량은 못 정함)</span></h2>
+  <ol>
+    <li>단축어 앱에서 새 단축어를 만들고 <b>이미지 변환</b>(포맷)과 <b>이미지 크기 조절</b>(가로 크기) 동작을 넣습니다.</li>
+    <li>단축어 정보에서 <b>빠른 동작으로 사용</b>을 켜면 Finder에서 파일을 Control 클릭해 바로 실행할 수 있습니다.</li>
+  </ol>
+  <p>포맷과 가로 크기는 고정되지만, '1MB 이하'처럼 용량을 목표로 맞추는 동작은 없습니다. 결과가 넘었는지는 여전히 직접 확인해야 하고, 받는 곳이 늘면 단축어도 그만큼 늘어납니다.</p>
+
+  <h2>3. 받는 곳별 칸을 한 번 정해 두기: 드롭핏</h2>
+  <p>드롭핏(Dropfit)은 제가 만든 맥 앱입니다. 바탕화면의 작은 동그라미에 파일을 끌어다 놓으면 둘레에 칸이 나오고, 칸마다 받는 곳의 규격을 미리 정해 둘 수 있습니다.</p>
+  <figure>
+    <video src="/assets/guide/upload-presets-ko.mp4" poster="/assets/guide/upload-presets-ko.jpg" width="720" height="900" autoplay muted loop playsinline preload="metadata" aria-label="프로필 사진 칸이 1MB 이하만 받는다며 막히고, 드롭핏 동그라미의 '잡코리아 · 1MB' 칸에 놓아 만든 JPG는 같은 칸에서 등록되는 모습"></video>
+    <figcaption>받는 곳 이름을 붙인 칸에 놓으면 그 곳의 포맷·용량으로 바뀌고, <span class="nb">막혔던 칸에서 그대로 올라갑니다.</span></figcaption>
+  </figure>
+  <ol>
+    <li>동그라미를 우클릭해 설정(⌘,)을 열고 <b>메뉴</b>에서 칸을 고릅니다.</li>
+    <li>칸마다 <b>이름·포맷·용량·저장 위치</b>를 정합니다. 예: '클라이언트 · PDF · 25MB'(시안 이미지를 PDF 한 권으로 합쳐 25MB 아래로), '쇼핑몰 · JPG · 5MB', '프로필 · JPG · 1MB'.</li>
+    <li>다음부터는 파일이나 폴더를 그 칸에 놓기만 합니다. 정한 용량 아래로 맞춘 파일이 정한 폴더에 생기고, 원본은 그대로입니다.</li>
+  </ol>
+  <ul>
+    <li>칸은 6개이고, 같은 포맷으로 칸을 여러 개 둘 수 있습니다.</li>
+    <li>파일을 칸 위로 가져가면 '쇼핑몰 · JPG · 5MB'처럼 그 칸의 규격이 보여, 숫자를 기억하지 않아도 됩니다.</li>
+    <li>저장 위치를 받는 곳별 폴더로 정해 두면, 보낼 파일을 다운로드 폴더에서 찾지 않아도 됩니다.</li>
+    <li>정한 용량까지 줄이지 못한 파일이 있으면 '일부 파일이 정한 용량보다 큽니다'라고 바로 알려 줍니다.</li>
+  </ul>
+  <p>포맷 바꾸기는 무료입니다. 칸에 이름·용량·저장 위치를 정해 두는 프리셋은 Pro 기능이고, 처음 7일은 카드 등록 없이 무료로 쓸 수 있습니다. 클라이언트 파일은 맥 밖으로 나가지 않습니다.</p>
+
+  <h2>비교</h2>
+  <div class="table"><table>
+    <thead><tr><th>방법</th><th>가격</th><th>설정 저장</th><th>용량 목표</th><th>여러 장</th><th>업로드</th></tr></thead>
+    <tbody>
+      <tr><td>미리보기 내보내기</td><td>무료(기본 앱)</td><td>안 됨</td><td>품질 막대로 직접</td><td>한 장씩</td><td>없음</td></tr>
+      <tr><td>단축어 빠른 동작</td><td>무료(기본 앱)</td><td>포맷·가로 크기</td><td>없음</td><td>됨</td><td>없음</td></tr>
+      <tr class="us"><td>드롭핏 프리셋 칸</td><td>Pro(7일 무료)</td><td>이름·포맷·용량·위치</td><td>됨</td><td>여러 장·폴더째</td><td>없음</td></tr>
+      <tr><td>변환 사이트</td><td>대부분 무료(제한 있음)</td><td>사이트마다 다름</td><td>일부 사이트</td><td>사이트마다 다름</td><td>서버에 올림</td></tr>
+    </tbody>
+  </table></div>
+  <p>한 번만 용량을 줄이면 된다면 <a href="/guide/upload-size-limit/">용량 초과로 업로드가 안 될 때</a>를, 메일로 보낼 시안이 크면 <a href="/guide/email-attachment-too-large/">메일 첨부 25MB 넘을 때</a>를 보세요.</p>
+
+  <h2>자주 묻는 질문</h2>
+  <h3>맥에서 내보내기 설정을 저장해 두고 다시 쓸 수 있나요?</h3>
+  <p>미리보기는 내보낼 때마다 포맷과 품질을 다시 고릅니다. 단축어 앱으로 포맷과 가로 크기를 정한 단축어를 만들어 둘 수는 있지만, 용량(MB)을 목표로 맞추는 동작은 없습니다. 드롭핏은 칸마다 이름·포맷·용량·저장 위치를 정해 두고 놓기만 하면 됩니다.</p>
+  <h3>받는 곳별 칸은 몇 개까지 만들 수 있나요?</h3>
+  <p>드롭핏 동그라미의 칸은 6개이고, 칸마다 다른 이름·포맷·용량·저장 위치를 정할 수 있습니다. 같은 JPG라도 5MB 칸과 1MB 칸을 따로 둘 수 있습니다.</p>
+  <h3>무료로 쓸 수 있나요?</h3>
+  <p>포맷 바꾸기는 무료입니다. 칸에 이름·용량·저장 위치를 정해 두는 프리셋은 Pro 기능이고, 처음 7일은 카드 등록 없이 무료로 쓸 수 있습니다. 한 번 구입하면 구독이 없습니다.</p>
+  <h2>관련 가이드</h2>
+  <ul>
+    <li><a href="/guide/upload-size-limit/">용량 초과로 업로드가 안 될 때: 사진을 1MB·2MB 이하로 줄이는 법</a></li>
+    <li><a href="/guide/email-attachment-too-large/">메일 첨부 25MB 넘을 때: 시안 PDF를 첨부로 보내는 법</a></li>
+    <li><a href="/guide/mac-convert-without-upload/">클라이언트 파일, 변환 사이트에 올려도 될까</a></li>
+  </ul>
+  <div class="cta">
+    <p><b>드롭핏(Dropfit) 맥 앱</b> · 형식 바꾸기는 무료 · 처음 7일 Pro 포함</p>
+    <p class="meta">macOS 14 이상 · Apple Silicon과 Intel 모두 지원</p>
+    <a class="pill" href="https://dropfit.kr/?from=g-preset">dropfit.kr에서 보기</a>
+  </div>
+  <p class="src">출처: Apple 미리보기 사용 설명서(이미지 파일 유형 변환), Apple 단축어 사용 설명서(빠른 동작), Gmail 고객센터(첨부 파일 25MB). 쇼핑몰·프로필 용량은 예시이며 각 사이트 안내가 기준입니다. 드롭핏 동작은 2.0 앱 소스 기준, 2026-12-10 확인.</p>
+</main>
+<footer>
+  <div class="wrap">
+    <a href="../../">Dropfit</a>
+    <nav><a href="../../terms.html">이용 약관</a> <a href="../../refund.html">환불 규정</a> <a href="../../privacy.html">개인정보 처리방침</a> <a href="/en/guide/mac-upload-presets/" hreflang="en">English</a> <a href="/ja/guide/" hreflang="ja" lang="ja" data-ja>日本語</a></nav>
+  </div>
+</footer>
+</body>
+</html>
