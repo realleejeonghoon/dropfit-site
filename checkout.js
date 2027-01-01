@@ -135,13 +135,14 @@
 
   // 가격 칸이 화면 600px 안으로 들어오면 불러옵니다.
   function watch() {
-    var target = document.querySelector('[data-price]');
-    if (!target) return;
+    // 가격 칸을 모두 지켜본다(2027-01-01): 기념가가 끝나 첫 칸(기념가)이 숨자 화면에 들어오지 않아 가격을 못 불러왔다.
+    var targets = document.querySelectorAll('[data-price]');
+    if (!targets.length) return;
     if (!('IntersectionObserver' in window)) { load().then(showPrice); return; }
     var io = new IntersectionObserver(function (es) {
       if (es.some(function (x) { return x.isIntersecting; })) { io.disconnect(); load().then(showPrice); }
     }, { rootMargin: '600px 0px' });
-    io.observe(target);
+    Array.prototype.forEach.call(targets, function (t) { io.observe(t); });
   }
 
   if (C.stage === 'open') {
